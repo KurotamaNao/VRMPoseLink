@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VRMAのポーズを読み込む | VRMPoseLink 使い方</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lang="ja" data-page="vrma">
+<main>
+<h1>VRMAのポーズを読み込む</h1>
+<p class="lead">VRMA（.vrma）は、VRMモデル用のポーズ・モーションのファイルです。ポーズ集などのVRMAを読み込めば、一からポーズを作らなくても、読み込んだポーズを調整して使えます。</p>
+
+<div class="first">
+<ol>
+  <li>先にモデル（.vrm）を読み込みます。</li>
+  <li><b>.vrma ファイルを画面にドラッグ＆ドロップ</b>すると、モデルがそのポーズになります。</li>
+  <li>その後は、通常の操作と同じくドラッグでポーズを調整できます（<a href="basics.html">ポーズの動かし方</a>）。</li>
+</ol>
+<p>動きの入ったVRMAの場合は、画面左下に表示される「<b>ポーズ（VRMA）</b>」の小窓で<b>コマ送り</b>し、任意の瞬間のポーズで止められます。</p>
+</div>
+
+<h2 id="load">読み込み方</h2>
+<ul>
+  <li>.vrma を画面に<b>ドラッグ＆ドロップ</b></li>
+  <li>上の「<b>ファイル → ポーズを読み込む（VRMA）…</b>」から選ぶ</li>
+</ul>
+<p>.vrm と .vrma を一緒にドロップすると、モデルを読み込んだあとに、そのポーズを適用します。</p>
+<p>VRMAに表情や目線が含まれている場合は、それらも一緒に適用されます。</p>
+<figure class="shot" data-src="../images/ja/vrma-drop.png" data-what="VRMAを読み込んで、モデルがそのポーズになったところ（左下にポーズ（VRMA）の小窓）"></figure>
+
+<h2 id="frames">動きの入ったVRMA（コマ送り）</h2>
+<p>動きの入ったVRMAを読み込むと、「ポーズ（VRMA）」の小窓に再生とコマ送りが出ます。</p>
+<table>
+  <tr><th>ボタン・スライダー</th><th>すること</th></tr>
+  <tr><td>▶ 再生</td><td>動きを再生します。もう一度押すと止まります。</td></tr>
+  <tr><td>くり返す</td><td>最後まで行ったら、最初からくり返します。</td></tr>
+  <tr><td>×0.25 〜 ×2</td><td>再生の速さを選びます。</td></tr>
+  <tr><td>コマ送り</td><td>スライダーを動かして、任意の瞬間（秒）で止めます。</td></tr>
+</table>
+<p>止めたところのポーズから、調整を始められます。</p>
+<div class="note"><p>調整は、使うコマを決めてからにしてください。そのあとコマ送りや再生をすると、そのコマのポーズに戻ります（調整の前に戻りたいときは <kbd>Ctrl</kbd>＋<kbd>Z</kbd> か「履歴」から）。</p></div>
+<p>小窓は「この小窓を閉じる」で閉じられます。置き場所は、ほかの小窓と同じように動かせます（<a href="layout.html">画面を使いやすくする</a>）。</p>
+
+<h2 id="with-pins">しおりと組み合わせる</h2>
+<p>いくつかのVRMAを読み込んで、それぞれ調整したら <kbd>P</kbd> で<a href="bookmarks.html#pins">しおり</a>を挟んでおくと、クリックで切り替えられるようになります。配信中のポーズ切り替えにも使えます。</p>
+
+<h2 id="export">今のポーズをVRMAで書き出す</h2>
+<p>「<b>ファイル → ポーズを書き出す（VRMA）…</b>」で、今のポーズ・表情・目線をVRMAで保存します（ダウンロードフォルダに保存されます）。</p>
+<ul>
+  <li>このアプリで、あとから読み込んで使えます。</li>
+  <li>VRMAに対応したほかのソフトでも読み込めます。</li>
+  <li>手で固定した<b>髪の房の形は含まれません</b>。</li>
+</ul>
+
+<h2 id="stream">配信で使う</h2>
+<p>読み込んだVRMAのポーズは、そのまま<a href="obs.html">OBSに映す</a>ことも、<a href="vmc.html">VSeeFaceなどへ送る</a>こともできます。</p>
+</main>
+<script src="../assets/site.js"></script>
+</body>
+</html>

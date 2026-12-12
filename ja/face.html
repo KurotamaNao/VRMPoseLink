@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>目線・表情 | VRMPoseLink 使い方</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lang="ja" data-page="face">
+<main>
+<h1>目線・表情</h1>
+<p class="lead">右の欄の「目線・表情」でできることを説明します。</p>
+
+<div class="first">
+<ul>
+  <li><b>表情</b>：スライダーで強さを調整します。複数の表情を混ぜて使えます。</li>
+  <li><b>カメラ目線</b>：「カメラ目線」にチェックを入れると、カメラを動かしても目が追います。</li>
+  <li>表情でまばたきの形が崩れるときは、その表情の「<b>補正</b>」か「<b>止める</b>」を使います。</li>
+</ul>
+</div>
+
+<h2 id="gaze">目線</h2>
+<ul>
+  <li><b>カメラ目線</b>：カメラを動かしても目が追います。</li>
+  <li><b>目線 左右・上下</b>：スライダーで目の向きを決めます。</li>
+  <li><b>目が動く範囲</b>：目線を動かしても目があまり動かないときに広げます。Webカメラ・VSeeFaceの目線にも効き、モデルごとに覚えます。</li>
+</ul>
+
+<h2 id="expr">表情</h2>
+<p>モデルに入っている表情が並びます。スライダーで強さを決めて、混ぜて使えます。「表情をリセット」で、すべて0に戻ります。</p>
+<p>表情ごとに、まばたきの扱いを決められます。</p>
+<ul>
+  <li><b>補正</b>：その表情が強いほど、まばたきを弱めます（目の形が崩れないように）。</li>
+  <li><b>止める</b>：その表情が出ている間は、まばたきしません。</li>
+</ul>
+<p>「まばたきをまとめて」の「全部 補正」「全部 止める」「全部外す」で、口（あいうえお）とまばたき・ウインク以外の表情にまとめて設定できます。受け取った表情（Webカメラ・VSeeFace）にも効きます。</p>
+<p>キーを押して表情を変えたいときは、<a href="tracking.html#expr-keys">表情キー</a>を使います。</p>
+<figure class="shot" data-src="../images/ja/pose-face.png" data-what="右の「目線・表情」の欄（表情のスライダーとまばたきの補正・止めるが見えている状態）"></figure>
+</main>
+<script src="../assets/site.js"></script>
+</body>
+</html>

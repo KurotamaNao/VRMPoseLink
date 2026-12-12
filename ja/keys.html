@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>キー設定 | VRMPoseLink 使い方</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lang="ja" data-page="keys">
+<main>
+<h1>キー設定</h1>
+<p class="lead">キーの一覧（初期設定）と、キーの変え方を説明します。</p>
+
+<div class="first">
+<ul>
+  <li>よく使うキー：<kbd>G</kbd> つかんで動かす ／ <kbd>R</kbd> 回転 ／ <kbd>Esc</kbd> 選択をはずす ／ <kbd>Tab</kbd> つかみ方の切り替え ／ <kbd>P</kbd> しおりを挟む ／ <kbd>Ctrl</kbd>＋<kbd>Z</kbd> 元に戻す</li>
+  <li>キーを変えるときは、上の「<b>キー設定</b>」を開き、変えたい操作のボタンを押してから、使いたいキーを押します。</li>
+</ul>
+</div>
+
+<h2 id="list">キーの一覧（初期設定）</h2>
+<p>「なし」のものは、初期状態ではキーが割り当てられていません。必要に応じて「キー設定」で割り当ててください。</p>
+
+<h3>ポーズ</h3>
+<table>
+  <tr><th>キー</th><th>すること</th></tr>
+  <tr><td><kbd>L</kbd></td><td>関節制限のON/OFF</td></tr>
+  <tr><td><kbd>M</kbd></td><td>顔パース補正のON/OFF</td></tr>
+  <tr><td><kbd>Tab</kbd></td><td>つかみ方を切り替え（メッシュ → ボーン → 3Dオブジェクト → つかまない）</td></tr>
+  <tr><td><kbd>H</kbd></td><td>髪をつかまない</td></tr>
+  <tr><td><kbd>T</kbd>（押しながら）</td><td>部位をドラッグしてねじる</td></tr>
+  <tr><td><kbd>F</kbd>（押しながら）</td><td>部位をドラッグして、その関節だけ回す</td></tr>
+  <tr><td><kbd>P</kbd></td><td>しおりを挟む</td></tr>
+  <tr><td><kbd>G</kbd></td><td>移動（Blender風）</td></tr>
+  <tr><td><kbd>R</kbd></td><td>回転（Blender風）</td></tr>
+  <tr><td><kbd>S</kbd></td><td>大きさ（Blender風・3Dオブジェクトだけ）</td></tr>
+  <tr><td><kbd>Shift</kbd>＋<kbd>D</kbd></td><td>選んでいる3Dオブジェクトを複製</td></tr>
+</table>
+
+<h3>配信中</h3>
+<table>
+  <tr><th>キー</th><th>すること</th></tr>
+  <tr><td>なし</td><td>VMC対応ソフトから受け取るON/OFF</td></tr>
+  <tr><td><kbd>Q</kbd></td><td>左手の動き方を切り替え（体と一緒 → 固定 → 頭に付く）</td></tr>
+  <tr><td><kbd>E</kbd></td><td>右手の動き方を切り替え（体と一緒 → 固定 → 頭に付く）</td></tr>
+  <tr><td><kbd>A</kbd></td><td>左手の形を切り替え（自然 → グー → パー → ピース）</td></tr>
+  <tr><td><kbd>D</kbd></td><td>右手の形を切り替え（自然 → グー → パー → ピース）</td></tr>
+  <tr><td>なし</td><td>左手・右手を、自然・グー・パー・ピースのどれかに直接する（8つ）</td></tr>
+</table>
+
+<h3>カメラ</h3>
+<table>
+  <tr><th>キー</th><th>すること</th></tr>
+  <tr><td><kbd>↑</kbd> <kbd>↓</kbd>（押している間）</td><td>カメラをその場で見上げる・見下ろす</td></tr>
+  <tr><td><kbd>←</kbd> <kbd>→</kbd>（押している間）</td><td>カメラをその場で左・右に向ける</td></tr>
+  <tr><td><kbd>Shift</kbd>＋<kbd>1</kbd>〜<kbd>6</kbd></td><td>クイックカメラ1〜6に切り替え</td></tr>
+  <tr><td><kbd>Alt</kbd>＋<kbd>1</kbd>〜<kbd>6</kbd></td><td>今のカメラをクイックカメラ1〜6に登録</td></tr>
+</table>
+<p>矢印キーは、部位を選んでいるときは「その部位を少しずつ動かす」になります。</p>
+
+<h3>変えられないキー</h3>
+<table>
+  <tr><th>キー</th><th>すること</th></tr>
+  <tr><td><kbd>Ctrl</kbd>＋<kbd>Z</kbd></td><td>元に戻す</td></tr>
+  <tr><td><kbd>Ctrl</kbd>＋<kbd>Y</kbd>、<kbd>Ctrl</kbd>＋<kbd>Shift</kbd>＋<kbd>Z</kbd></td><td>やり直し</td></tr>
+  <tr><td><kbd>Esc</kbd></td><td>選択をはずす</td></tr>
+  <tr><td><kbd>Ctrl</kbd>＋<kbd>O</kbd></td><td>プロジェクトを開く</td></tr>
+  <tr><td><kbd>Ctrl</kbd>＋<kbd>S</kbd></td><td>上書き保存</td></tr>
+  <tr><td><kbd>Ctrl</kbd>＋<kbd>Shift</kbd>＋<kbd>S</kbd></td><td>名前を付けて保存</td></tr>
+</table>
+
+<h3>マウス</h3>
+<table>
+  <tr><th>操作</th><th>すること</th></tr>
+  <tr><td>部位をドラッグ</td><td>動かす・回す（<a href="basics.html#move">基本操作</a>）</td></tr>
+  <tr><td><kbd>Shift</kbd>＋ドラッグ</td><td>ゆっくり細かく動かす</td></tr>
+  <tr><td>背景を左ドラッグ ／ 右ドラッグ ／ ホイール</td><td>カメラを回す ／ 上下左右に動かす ／ 近づく・離れる</td></tr>
+  <tr><td><kbd>Ctrl</kbd>＋左ドラッグ</td><td>ライトの向き</td></tr>
+  <tr><td><kbd>Ctrl</kbd>＋右ドラッグ</td><td>カメラをその場で向ける</td></tr>
+</table>
+
+<h2 id="change">キーを変える</h2>
+<ol>
+  <li>上の「<b>キー設定</b>」を開きます。</li>
+  <li>変えたい操作のキーのボタンを押してから、使いたいキーを押します。<kbd>Shift</kbd>・<kbd>Ctrl</kbd>・<kbd>Alt</kbd>との組み合わせもできます。</li>
+  <li><kbd>Esc</kbd>でやめる、× で「なし」にします。</li>
+</ol>
+<p>ほかの操作で使っているキーを割り当てると、元の操作のキーは「なし」になります。「最初の設定に戻す」ですべて初期設定に戻ります。VSeeFaceの表情ショートカットなど、ほかのソフトのキーと重ならないようにしてください。</p>
+<p>表情キーの設定方法は <a href="tracking.html#expr-keys">表情キー</a> を見てください。</p>
+<figure class="shot" data-src="../images/ja/keys-settings.png" data-what="「キー設定」を開いたところ"></figure>
+
+<p>右の欄や小窓の置き場所・左上のボタンは、<a href="layout.html">画面を使いやすくする</a> を見てください。</p>
+</main>
+<script src="../assets/site.js"></script>
+</body>
+</html>

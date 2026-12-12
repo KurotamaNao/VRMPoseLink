@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>しおり・履歴・クイックカメラ | VRMPoseLink 使い方</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lang="ja" data-page="bookmarks">
+<main>
+<h1>しおり・履歴・クイックカメラ</h1>
+<p class="lead">作ったポーズや視点を記録して、すぐに呼び出せます。配信中のポーズ切り替えにも使えます。</p>
+
+<div class="first">
+<ul>
+  <li>残しておきたいポーズができたら、<kbd>P</kbd> でしおりを挟みます。</li>
+  <li>右下の「履歴・しおり」で、しおりを<b>クリック</b>すると、その状態に戻ります。</li>
+  <li>カメラの位置は、「クイックカメラ」の空き枠をクリックして登録し、<kbd>Shift</kbd>＋<kbd>1</kbd>〜<kbd>6</kbd>で切り替えます。</li>
+</ul>
+</div>
+
+<h2 id="pins">しおり</h2>
+<p>今の状態を記録しておく機能です。「履歴・しおり」の小窓にあります。</p>
+<ul>
+  <li>「📌 しおりを挟む」か <kbd>P</kbd> で挟みます。</li>
+  <li>挟んだしおりをクリックすると、その状態に戻ります。</li>
+  <li>しおりはドラッグで並べ替えられます。</li>
+</ul>
+<h3>しおりで戻すもの</h3>
+<table>
+  <tr><th>選ぶもの</th><th>戻すもの</th><th>主な用途</th></tr>
+  <tr><td>全部</td><td>ポーズ・表情と目線・カメラ・顔パース補正・演出をまとめて</td><td>絵の再現</td></tr>
+  <tr><td>ポーズだけ</td><td>ポーズ（髪の房の形も）だけ。カメラなどはそのまま</td><td>配信中のポーズ切り替え</td></tr>
+</table>
+<p><b>演出をゆっくり変える時間</b>：「全部」で戻すとき、演出（リムライトの強さ・ライトの向きや色・風など、スライダーのあるもの）を、この秒数かけて少しずつ変えます。0にするとすぐ切り替わります。</p>
+<figure class="shot" data-src="../images/ja/bookmarks-pins.png" data-what="「履歴・しおり」の小窓（しおりがいくつか挟まっている状態）"></figure>
+
+<h2 id="history">履歴</h2>
+<p>「履歴・しおり」の小窓の下に、これまでの操作が並びます。クリックすると、その時点に戻ります。小窓のふちを上下にドラッグすると、高さを変えられます。</p>
+
+<h2 id="quick-camera">クイックカメラ</h2>
+<p>カメラの位置を6つまで記録できます。ポーズは変わりません。</p>
+<ul>
+  <li>空き枠をクリックすると、今のカメラ（顔パース補正の設定も）を登録します。</li>
+  <li>登録したものをクリックすると、そのカメラに切り替わります。</li>
+</ul>
+<table>
+  <tr><th>キー</th><th>すること</th></tr>
+  <tr><td><kbd>Shift</kbd>＋<kbd>1</kbd>〜<kbd>6</kbd></td><td>カメラ1〜6に切り替え</td></tr>
+  <tr><td><kbd>Alt</kbd>＋<kbd>1</kbd>〜<kbd>6</kbd></td><td>今のカメラを1〜6に登録</td></tr>
+</table>
+</main>
+<script src="../assets/site.js"></script>
+</body>
+</html>

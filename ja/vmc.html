@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VMC対応ソフトへ送る | VRMPoseLink 使い方</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lang="ja" data-page="vmc">
+<main>
+<h1>VMC対応ソフトへ送る</h1>
+<p class="lead">VRMPoseLink で作ったポーズを、VSeeFace などのVMC対応ソフトへ送ります。普段お使いのソフトはそのままに、ポーズだけを VRMPoseLink で付けたいときに使います。</p>
+
+<div class="first">
+<ol>
+  <li>VSeeFace の VMC protocol の<b>受信（receiver）</b>をONにして、受信のポート番号を VRMPoseLink の「<b>送り先のポート番号</b>」（初期値は <b>39539</b>）と同じにします。</li>
+  <li>VRMPoseLink の「<b>配信</b>」→「VMC対応ソフトへポーズを送る」の「<b>送る</b>」をONにします。</li>
+</ol>
+</div>
+
+<div class="note"><p>VSeeFace などから顔の動きを<b>受け取る</b>ときは、<a href="tracking.html#vmc-recv">トラッキング</a>のページを見てください。</p></div>
+
+<h2 id="send">VSeeFace へ送る</h2>
+<ol>
+  <li>VSeeFace の設定（General settings）の「VMC protocol」で、<b>受信（receiver）</b>をONにします。</li>
+  <li>受信のポート番号を、VRMPoseLink の「<b>送り先のポート番号</b>」（初期値は <b>39539</b>）と同じにします。</li>
+  <li>VRMPoseLink の上の「<b>配信</b>」を開き、「VMC対応ソフトへポーズを送る」の「<b>送る</b>」をONにします。</li>
+</ol>
+<p>VSeeFace の「Track face features」をONにすると、顔は VSeeFace のトラッキングで動きます。</p>
+<figure class="shot" data-src="../images/ja/vmc-send.png" data-what="「配信」メニューの「VMC対応ソフトへポーズを送る」と、VSeeFaceの受信の設定"></figure>
+
+<h2 id="options">送るときの設定</h2>
+<table>
+  <tr><th>設定</th><th>内容</th></tr>
+  <tr><td>ポーズの切り替えのなめらかさ</td><td>ポーズを変えたとき、送り先でなめらかに切り替わります。</td></tr>
+  <tr><td>頭と首は送らない</td><td>ONにすると、送り先のソフトの頭の動き（顔のトラッキング）を使います。初期値はONです。</td></tr>
+  <tr><td>表情も送る</td><td>表情・まばたき・口と、表情キーで出した表情を送ります。送り先のソフトで顔のトラッキングも使うときは、表情が競合するためOFFにします。</td></tr>
+</table>
+<p>指の形・体全体の位置も送信されます。</p>
+
+<h2 id="cannot">送れないもの</h2>
+<p>カメラ（パース）・顔パース補正・髪の固定・演出は送れません。これらは、VRMPoseLink の画面を <a href="obs.html">OBSに映す</a> ときに使えます。</p>
+
+<h2 id="both">受け取りと送信を同時に使うとき</h2>
+<p>受け取るポート番号（39540）と送り先のポート番号（39539）は、別の番号にしてください。同じ番号にすると、送信したデータを自分で受け取ってしまいます。</p>
+</main>
+<script src="../assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>はじめかた | VRMPoseLink 使い方</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-lang="ja" data-page="start">
+<main>
+<h1>はじめかた</h1>
+<p class="lead">ダウンロードしたzipを展開して、モデルを読み込むまでの手順です。</p>
+
+<div class="first">
+<ol>
+  <li>zipを右クリックして「<b>すべて展開</b>」を選びます。</li>
+  <li>展開したフォルダの中の <b>VRMPoseLink.exe</b> をダブルクリックします。</li>
+  <li>青い警告画面が表示された場合は、「<b>詳細情報</b>」→「<b>実行</b>」を押します。</li>
+  <li>言語を選び、VRMファイル（.vrm）を画面に<b>ドラッグ＆ドロップ</b>します。</li>
+</ol>
+<p>モデルを読み込んだら、<a href="basics.html">ポーズの動かし方</a> に進んでください。</p>
+</div>
+
+<h2 id="env">動作環境</h2>
+<ul>
+  <li>Windows 10 / 11（64bit）</li>
+  <li>VRMモデル（.vrm）。VRoid Studio などで作れます。</li>
+</ul>
+
+<h2 id="install">インストール</h2>
+<p>インストーラーはありません。zipを展開すると、そのまま使えます。</p>
+<ol>
+  <li>ダウンロードした <b>VRMPoseLink_（バージョン）.zip</b> を右クリックして、「<b>すべて展開</b>」を選びます。</li>
+  <li>展開したフォルダを、任意の場所（ドキュメントなど）に置きます。</li>
+  <li>フォルダの中の <b>VRMPoseLink.exe</b> をダブルクリックすると起動します。</li>
+</ol>
+<div class="note">
+  <p>zipを開いただけ（展開していない）の状態では起動できません。必ず「すべて展開」してから起動してください。</p>
+</div>
+
+<h2 id="smartscreen">Windowsの警告画面が出たとき</h2>
+<p>初めて起動すると、「WindowsによってPCが保護されました」という青い画面が表示されることがあります。個人が開発したアプリで表示されることがある画面です。</p>
+<ol>
+  <li>「<b>詳細情報</b>」を押します。</li>
+  <li>下に出る「<b>実行</b>」を押します。</li>
+</ol>
+<p>次回からは表示されません。</p>
+<figure class="shot" data-src="../images/ja/start-smartscreen.png" data-what="Windowsの警告画面（「詳細情報」を押したあと、「実行」ボタンが見えている状態）"></figure>
+
+<h2 id="welcome">はじめの画面</h2>
+<p>初めて起動したときだけ、はじめの画面が表示されます。</p>
+<ol>
+  <li><b>言語を選ぶ</b>：日本語か English を選びます。あとから上の「🌐 Language」で変更できます。</li>
+  <li><b>モデルを読み込む</b>：「VRMファイルを選ぶ…」を押して .vrm を選びます。ウィンドウに .vrm をドラッグ＆ドロップしても読み込めます。「あとで」を押して閉じることもできます。</li>
+</ol>
+<figure class="shot" data-src="../images/ja/start-welcome.png" data-what="はじめの画面（言語を選ぶところ）"></figure>
+
+<h2 id="load">モデル（VRM）を読み込む</h2>
+<p>2回目以降は、次のいずれかの方法で読み込みます。</p>
+<ul>
+  <li>上の「<b>ファイル</b> → <b>モデルを読み込む（VRM）…</b>」</li>
+  <li>.vrm ファイルを画面にドラッグ＆ドロップ</li>
+  <li>「ファイル → <b>最近使ったモデル</b>」「<b>お気に入りのモデル</b>」から選ぶ</li>
+</ul>
+<p>読み込むと、画面の左上に黄色い「操作ガイド」が表示されます。今の状態でできる操作が表示されるので、操作がわからないときは確認してください。続きは <a href="basics.html">基本操作</a> へ。</p>
+<figure class="shot" data-src="../images/ja/start-loaded.png" data-what="モデルを読み込んだ直後の画面（左上に操作ガイド）"></figure>
+
+<h2 id="update">更新のしかた</h2>
+<p>新しいバージョンのzipを展開して、古いフォルダと入れ替えてください。キー設定・小窓の配置・しおりなどの設定は、そのまま残ります。</p>
+
+<h2 id="uninstall">アンインストール・PCを手放すとき</h2>
+<p>アプリのフォルダを削除すると、アンインストールできます。設定と、読み込んだモデルのコピーは次のフォルダに残ります。PCを譲渡・処分するときは、このフォルダも削除してください。</p>
+<p><code>%APPDATA%\VRMPoseLink</code></p>
+<p class="lead">エクスプローラーのアドレス欄に上の文字を入力すると、そのフォルダが開きます。</p>
+</main>
+<script src="../assets/site.js"></script>
+</body>
+</html>

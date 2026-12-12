@@ -3,14 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Camera settings | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="camera">
 <main>
 <h1>Camera settings</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/camera.html">日本語のページを見る</a></p></div>
+<p class="lead">What you can do in the “Camera” panel. For moving the camera with the mouse, see <a href="basics.html#camera">Moving the camera</a>.</p>
+
+<div class="first">
+<ul>
+  <li><b>Focal length</b>: smaller values give a wider angle (more impact), larger values a telephoto look. The default is 35mm.</li>
+  <li><b>Face perspective correction</b>: keeps the face from distorting even with a wide angle. Switch it ON/OFF with <kbd>M</kbd>.</li>
+  <li>If you lose track of the camera, click “<b>Reset to full body</b>”.</li>
+</ul>
+</div>
+
+<h2 id="settings">Settings</h2>
+<table>
+  <tr><th>Setting</th><th>Description</th></tr>
+  <tr><td>Lock camera</td><td>The mouse no longer moves the view. Use it to keep the perspective fixed.</td></tr>
+  <tr><td>Focal length (35mm equiv.)</td><td>Smaller values give a wider angle (more impact); larger values give a telephoto look (flatter). Common focal lengths can be chosen with buttons. The default is 35mm.</td></tr>
+  <tr><td>Roll</td><td>Tilts the view to the left or right.</td></tr>
+  <tr><td>Keep the character's size when changing focal length</td><td>When ON, the camera moves forward or back so that the character's size does not change when you change the focal length.</td></tr>
+  <tr><td>Motion smoothing</td><td>The camera follows a little behind, smoothly. Applies to both this screen and the stream view. At 0% there is no delay.</td></tr>
+  <tr><td>Reset to full body</td><td>Use it when you lose track of the camera position.</td></tr>
+</table>
+
+<h2 id="face-persp">Face perspective correction</h2>
+<p>Keeps the face from distorting even when you use a wide angle for an impactful body. Only the look changes; the pose does not. Switch it ON/OFF with <kbd>M</kbd> or the top-left button.</p>
+<ul>
+  <li><b>Strength</b>: the default is 80%.</li>
+  <li><b>Range</b>: choose from Head and hair / Down to the neck / Down to the upper chest.</li>
+</ul>
+<figure class="shot" data-src="../images/en/pose-face-persp.png" data-what="Wide angle, face perspective correction OFF and ON side by side"></figure>
 </main>
 <script src="../assets/site.js"></script>
 </body>

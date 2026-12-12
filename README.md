@@ -34,3 +34,8 @@
 - もとはアプリのリポジトリの `更新履歴.md`（新しい版をいちばん上に書き足す）。
 - 書き足したら、wikiのフォルダで `python tools/make_changes.py` を動かすと、`ja/changes.html`（日本語の行）と `en/changes.html`（英語の行）が作り直される。直接は書きかえない。
 - ファイル名 `changes.html` はアプリの「バージョン情報」のリンク先なので変えない。
+
+## 英語ページ（en/）
+- 英語の本文は `tools/en_src1.html` `tools/en_src2.html` に書いてあり、`python tools/make_en_pages.py` で `en/*.html` を作る（changes.html は make_changes.py が作る）。
+- 画面の言葉は、アプリの英語表示（本体の `js/lang/en.js`）に合わせる。例：右の欄は Pose / Gaze & expressions / Camera / Effects / 3D objects / Appearance、左上のボタンは “Add to top-left buttons”。
+- 日本語ページを直したら、英語の本文も同じところを直す。

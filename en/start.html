@@ -3,14 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Getting started | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="start">
 <main>
 <h1>Getting started</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/start.html">日本語のページを見る</a></p></div>
+<p class="lead">How to extract the downloaded zip file and load your model.</p>
+
+<div class="first">
+<ol>
+  <li>Right-click the zip file and choose “<b>Extract All</b>”.</li>
+  <li>Double-click <b>VRMPoseLink.exe</b> in the extracted folder.</li>
+  <li>If a blue warning screen appears, click “<b>More info</b>” → “<b>Run anyway</b>”.</li>
+  <li>Choose a language, then <b>drag &amp; drop</b> your VRM file (.vrm) onto the screen.</li>
+</ol>
+<p>Once the model is loaded, go on to <a href="basics.html">How to pose</a>.</p>
+</div>
+
+<h2 id="env">System requirements</h2>
+<ul>
+  <li>Windows 10 / 11 (64-bit)</li>
+  <li>A VRM model (.vrm). You can make one with VRoid Studio and similar software.</li>
+</ul>
+
+<h2 id="install">Installation</h2>
+<p>There is no installer. Extract the zip file and the app is ready to use.</p>
+<ol>
+  <li>Right-click the downloaded <code>VRMPoseLink_(version).zip</code> and choose “Extract All”.</li>
+  <li>Put the extracted folder anywhere you like (for example, Documents).</li>
+  <li>Double-click <b>VRMPoseLink.exe</b> in the folder to start the app.</li>
+</ol>
+<div class="warn"><p>The app cannot start if you only open the zip file without extracting it. Always use “Extract All” before starting the app.</p></div>
+
+<h2 id="smartscreen">If a Windows warning appears</h2>
+<p>The first time you start the app, a blue screen saying “Windows protected your PC” may appear. This screen can appear for apps made by individual developers.</p>
+<ol>
+  <li>Click “<b>More info</b>”.</li>
+  <li>Click “<b>Run anyway</b>” at the bottom.</li>
+</ol>
+<p>It will not appear again.</p>
+<figure class="shot" data-src="../images/en/start-smartscreen.png" data-what="The Windows SmartScreen warning with More info opened"></figure>
+
+<h2 id="welcome">Welcome screen</h2>
+<p>The welcome screen appears only the first time you start the app.</p>
+<ol>
+  <li><b>Choose a language</b>: Choose 日本語 or English. You can change it later from “🌐 Language” at the top.</li>
+  <li><b>Load a model</b>: Click “Choose a VRM file…” and select a .vrm file. You can also drag &amp; drop a .vrm file onto the window. Click “Later” to close the screen.</li>
+</ol>
+<figure class="shot" data-src="../images/en/start-welcome.png" data-what="The welcome screen"></figure>
+
+<h2 id="load">Loading a model (VRM)</h2>
+<p>From the second time on, load a model in one of these ways:</p>
+<ul>
+  <li>“File → Load model (VRM)…” at the top</li>
+  <li>Drag &amp; drop a .vrm file onto the screen</li>
+  <li>Choose from “File → Recent models” or “Favorite models”</li>
+</ul>
+<p>When the model is loaded, the yellow “Guide” appears at the top left of the screen. It shows what you can do in the current state, so check it if you are not sure what to do next. Continue with <a href="basics.html">How to pose</a>.</p>
+<figure class="shot" data-src="../images/en/start-loaded.png" data-what="Right after loading a model (with the Guide showing)"></figure>
+
+<h2 id="update">Updating</h2>
+<p>Extract the zip file of the new version and replace the old folder with it. Your shortcuts, window layout, bookmarks and other settings are kept.</p>
+
+<h2 id="uninstall">Uninstalling / passing on your PC</h2>
+<p>Delete the app folder to uninstall the app. Your settings and copies of the models you loaded stay in the following folder. Delete this folder too when you give away or dispose of your PC.</p>
+<p><code>%APPDATA%\VRMPoseLink</code></p>
+<p>Type the text above into the address bar of File Explorer to open that folder.</p>
 </main>
 <script src="../assets/site.js"></script>
 </body>

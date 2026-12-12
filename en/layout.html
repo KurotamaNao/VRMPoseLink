@@ -3,14 +3,89 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Arranging the screen | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="layout">
 <main>
 <h1>Arranging the screen</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/layout.html">日本語のページを見る</a></p></div>
+<p class="lead">You can arrange the right panels, floating windows and top-left buttons to suit the way you work. For example, you can keep only the settings you use while streaming close at hand.</p>
+
+<div class="first">
+<ul>
+  <li><b>Panel → floating window</b>: Drag a panel heading (such as “Effects”) onto the screen and release it. It becomes a floating window you can move freely.</li>
+  <li><b>Floating window → panel</b>: Drag the heading of a floating window onto the right panel area and release it. It goes back to the right.</li>
+  <li><b>Add to the top-left buttons</b>: <b>Right-click</b> a frequently used setting (switch, slider, etc.) and choose “<b>Add to top-left buttons</b>”. You can then use it from the top left without opening the right panel.</li>
+  <li>To return to the original layout, choose “<b>View</b>” → “<b>Reset to default layout</b>” at the top.</li>
+</ul>
+</div>
+
+<h2 id="panel">Right panels</h2>
+<p>The right side has the “Pose”, “Gaze &amp; expressions”, “Camera”, “Effects”, “3D objects” and “Appearance” panels.</p>
+<ul>
+  <li>Click a heading to open or close the panel. Closing panels you don't use gives you more room.</li>
+  <li>Drag a heading up or down within the right side to reorder the panels.</li>
+  <li>Drag a heading onto the screen and release it to turn that panel into a floating window.</li>
+</ul>
+
+<h2 id="windows">Floating windows</h2>
+<p>Floating windows are shown on top of the screen. Drag a heading to move the window anywhere.</p>
+<ul>
+  <li>Release a window near the edge of the screen or another window and it <b>snaps into place</b>. Snapped windows line up together.</li>
+  <li>Drag the heading of a window onto the right panel area and release it to put it back on the right.</li>
+  <li>Click a heading to collapse the window.</li>
+  <li>Drag the edge of “History &amp; bookmarks” up or down to change its height.</li>
+</ul>
+<table>
+  <tr><th>Window</th><th>When it appears</th></tr>
+  <tr><td>Guide (yellow, top left)</td><td>Always. Hide it with ×; show it again from the “View” menu</td></tr>
+  <tr><td>Quick cameras</td><td>Always (<a href="bookmarks.html#quick-camera">Quick cameras</a>)</td></tr>
+  <tr><td>History &amp; bookmarks</td><td>Always (<a href="bookmarks.html">Bookmarks &amp; history</a>)</td></tr>
+  <tr><td>Live controls</td><td>The first time you turn on tracking (<a href="tracking.html#live-window">Live controls</a>)</td></tr>
+  <tr><td>3D object list</td><td>While the 3D objects panel is open or an object is selected</td></tr>
+  <tr><td>Pose (VRMA)</td><td>When you load a VRMA file (<a href="vrma.html">Loading VRMA poses</a>)</td></tr>
+</table>
+<figure class="shot" data-src="../images/en/layout-drag.png" data-what="Dragging a panel heading onto the screen to make a floating window"></figure>
+
+<h2 id="view-menu">Setting everything from the “View” menu</h2>
+<p>In “View” at the top, you can choose “Right” (docked), “Floating” (movable on screen) or “Hidden” for each panel.</p>
+<ul>
+  <li><b>Reset to default layout</b>: puts everything back in its original place.</li>
+  <li><b>Reset floating window positions</b>: use this when a window has gone off the screen.</li>
+  <li><b>Show the guide</b>: shows or hides the Guide at the top left.</li>
+</ul>
+
+<h2 id="quick">Top-left buttons</h2>
+<p>You can line up frequently used settings as buttons at the top left of the screen. By default, “Joint limits” and “Face perspective correction” are there.</p>
+<h3>Adding and removing</h3>
+<ul>
+  <li><b>Add</b>: <b>right-click</b> a setting and choose “<b>Add to top-left buttons</b>”.</li>
+  <li><b>Remove</b>: <b>right-click</b> a top-left button and choose “Remove from the top-left buttons”. The original setting stays where it was.</li>
+</ul>
+<h3>Settings you can add</h3>
+<table>
+  <tr><th>Type of setting</th><th>How the top-left button works</th></tr>
+  <tr><td>ON/OFF (switches and checkboxes)</td><td>Click to switch ON/OFF. The current state is shown as “ON” or “OFF”.</td></tr>
+  <tr><td>Sliders</td><td>Move the slider directly on the button. Double-click to reset it to the default.</td></tr>
+  <tr><td>Choices (button rows and dropdowns)</td><td>Choose directly on the button. For hand shapes, right-click the “Left hand shape” or “Right hand shape” text.</td></tr>
+</table>
+<h3>Examples</h3>
+<ul>
+  <li><b>While streaming</b>: put “Blow wind”, “Add rim light” or expression sliders at the top left to use them without opening the right panel.</li>
+  <li><b>Focus pull</b>: right-click the “Focus distance” slider under “Depth of field” in Effects. It is added together with the “Face / Left hand / Right hand” buttons. Focus on a hand with a button, then slowly move the slider to the face for a focus pull.</li>
+  <li><b>Posing</b>: “Don't grab hair” and “Freeze swaying parts (hair, skirts, etc.)” at the top left are handy while posing.</li>
+</ul>
+<figure class="shot" data-src="../images/en/layout-quick.png" data-what="Right-clicking a setting to add it to the top-left buttons"></figure>
+
+<h2 id="tips">Other useful features</h2>
+<ul>
+  <li><b>Tooltips</b>: move the mouse over a setting name to see a detailed description.</li>
+  <li><b>Resetting a slider</b>: double-click the slider or click ↺ next to it.</li>
+  <li><b>“Camera only” badge</b>: when the grab mode is “Camera only”, “Camera only” is shown at the top left. Click it to go back to “Mesh”.</li>
+  <li><b>Drag &amp; drop files</b>: .vrm (models), .vrma (poses) and images (background images) can be loaded by dropping them onto the screen.</li>
+  <li><b>Moving your layout</b>: your window layout and top-left buttons can be moved to another PC with “File → Transfer settings”.</li>
+  <li><b>Language</b>: switch between 日本語 and English with “🌐 Language” at the top.</li>
+</ul>
 </main>
 <script src="../assets/site.js"></script>
 </body>

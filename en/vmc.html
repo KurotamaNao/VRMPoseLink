@@ -3,14 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Sending to VMC apps | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="vmc">
 <main>
 <h1>Sending to VMC apps</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/vmc.html">日本語のページを見る</a></p></div>
+<p class="lead">Send poses made in VRMPoseLink to VSeeFace and other VMC-compatible software. Use this when you want to keep using your usual software and add only the pose with VRMPoseLink.</p>
+
+<div class="first">
+<ol>
+  <li>In VSeeFace, turn on the VMC protocol <b>receiver</b> and set the receiving port to the same number as VRMPoseLink's “<b>Send port</b>” (default <b>39539</b>).</li>
+  <li>In VRMPoseLink, turn on “<b>Send</b>” under “Send pose to VMC software” in “<b>Streaming</b>”.</li>
+</ol>
+</div>
+
+<p>To receive face motion from VSeeFace and similar software, see <a href="tracking.html#vmc-recv">Tracking</a>.</p>
+
+<h2 id="send">Sending to VSeeFace</h2>
+<ol>
+  <li>In VSeeFace's settings (General settings), turn on the <b>receiver</b> under “VMC protocol”.</li>
+  <li>Set the receiving port to the same number as VRMPoseLink's “<b>Send port</b>” (default <b>39539</b>).</li>
+  <li>Open “Streaming” at the top of VRMPoseLink and turn on “Send” under “Send pose to VMC software”.</li>
+</ol>
+<p>If you turn on “Track face features” in VSeeFace, the face moves with VSeeFace's tracking.</p>
+<figure class="shot" data-src="../images/en/vmc-send.png" data-what="The Send pose to VMC software settings in the Streaming menu"></figure>
+
+<h2 id="options">Sending options</h2>
+<table>
+  <tr><th>Setting</th><th>Description</th></tr>
+  <tr><td>Pose transition smoothing</td><td>When you change the pose, it changes smoothly in the receiving software.</td></tr>
+  <tr><td>Don't send head and neck</td><td>When ON, the head motion (face tracking) of the receiving software is used. ON by default.</td></tr>
+  <tr><td>Also send expressions</td><td>Sends expressions, blinks, mouth and expressions from expression keys. Turn it OFF if you also use face tracking in the receiving software, because the expressions would conflict.</td></tr>
+</table>
+<p>Finger shapes and the position of the whole body are also sent.</p>
+
+<h2 id="cannot">What cannot be sent</h2>
+<p>The camera (perspective), face perspective correction, pinned hair and effects cannot be sent. These are available when you <a href="obs.html">show VRMPoseLink's view in OBS</a>.</p>
+
+<h2 id="both">Receiving and sending at the same time</h2>
+<p>Use different numbers for the receive port (39540) and the send port (39539). If they are the same, VRMPoseLink receives the data it sends.</p>
 </main>
 <script src="../assets/site.js"></script>
 </body>

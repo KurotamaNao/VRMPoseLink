@@ -3,14 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Loading VRMA poses | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="vrma">
 <main>
 <h1>Loading VRMA poses</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/vrma.html">日本語のページを見る</a></p></div>
+<p class="lead">VRMA (.vrma) is a pose and motion file format for VRM models. By loading a VRMA file from a pose pack, you can adjust an existing pose instead of making one from scratch.</p>
+
+<div class="first">
+<ol>
+  <li>Load your model (.vrm) first.</li>
+  <li><b>Drag &amp; drop a .vrma file onto the screen</b>, and the model takes that pose.</li>
+  <li>After that, you can adjust the pose by dragging as usual (<a href="basics.html">How to pose</a>).</li>
+</ol>
+<p>For a VRMA file with motion, use <b>frame stepping</b> in the “<b>Pose (VRMA)</b>” window at the bottom left to stop at any moment of the motion.</p>
+</div>
+
+<h2 id="load">How to load</h2>
+<ul>
+  <li>Drag &amp; drop a .vrma file onto the screen</li>
+  <li>Choose a file from “<b>File → Load pose (VRMA)…</b>” at the top</li>
+</ul>
+<p>If you drop a .vrm and a .vrma file together, the model is loaded first and the pose is then applied.</p>
+<p>If the VRMA file contains expressions or gaze, they are applied too.</p>
+<figure class="shot" data-src="../images/en/vrma-drop.png" data-what="Right after dropping a VRMA file (with the Pose (VRMA) window)"></figure>
+
+<h2 id="frames">VRMA files with motion (frame stepping)</h2>
+<p>When you load a VRMA file with motion, playback and frame stepping appear in the “Pose (VRMA)” window.</p>
+<table>
+  <tr><th>Button / slider</th><th>Action</th></tr>
+  <tr><td>▶ Play</td><td>Plays the motion. Click again to stop.</td></tr>
+  <tr><td>Loop</td><td>Starts again from the beginning after reaching the end.</td></tr>
+  <tr><td>×0.25 – ×2</td><td>Chooses the playback speed.</td></tr>
+  <tr><td>Frame (slider)</td><td>Move the slider to stop at any moment (seconds).</td></tr>
+</table>
+<p>You can start adjusting from the pose where you stopped.</p>
+<div class="warn"><p>Choose the frame you want to use before adjusting. If you step through frames or play the motion afterwards, the pose returns to the pose of that frame (to go back to before, use <kbd>Ctrl</kbd>+<kbd>Z</kbd> or “History”).</p></div>
+<p>Close the window with “Close this window”. You can move the window like any other floating window (<a href="layout.html">Arranging the screen</a>).</p>
+
+<h2 id="with-pins">Combining with bookmarks</h2>
+<p>Load several VRMA files, adjust each one, and press <kbd>P</kbd> to add a <a href="bookmarks.html#pins">bookmark</a>. You can then switch between them with a click. This is also useful for switching poses while streaming.</p>
+
+<h2 id="export">Exporting the current pose as VRMA</h2>
+<p>“<b>File → Export pose (VRMA)…</b>” saves the current pose, expression and gaze as a VRMA file (saved to your Downloads folder).</p>
+<ul>
+  <li>You can load it in this app later.</li>
+  <li>You can also load it in other software that supports VRMA.</li>
+  <li>Hair strand shapes you pinned by hand <b>are not included</b>.</li>
+</ul>
+
+<h2 id="stream">Using it on stream</h2>
+<p>A pose loaded from VRMA can be shown in OBS (<a href="obs.html">Showing it in OBS</a>) or sent to VSeeFace and similar software (<a href="vmc.html">Sending to VMC apps</a>), just like any other pose.</p>
 </main>
 <script src="../assets/site.js"></script>
 </body>

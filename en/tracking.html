@@ -3,14 +3,113 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Tracking (webcam &amp; VMC) | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="tracking">
 <main>
 <h1>Tracking (webcam &amp; VMC)</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/tracking.html">日本語のページを見る</a></p></div>
+<p class="lead">Keep the pose you made and move the character with face and body motion you receive. Set this up in the “Tracking” menu at the top.</p>
+
+<div class="first">
+<ul>
+  <li><b>Move with a webcam</b>: in “Tracking”, turn on “<b>Use</b>” for the webcam, look straight at the camera and click “<b>Set current face direction as front</b>”.</li>
+  <li><b>Receive from VSeeFace</b>: in VSeeFace, turn on the VMC protocol <b>sender</b> and set its port to the same number as VRMPoseLink's “<b>Receive port</b>” (default <b>39540</b>). Then turn on “<b>Use</b>” under “Receive from VMC software” in VRMPoseLink.</li>
+  <li>The pose you made stays as it is; only the face (and any body parts you set to receive) moves.</li>
+</ul>
+</div>
+
+<p>There are two ways to receive motion, and you can combine them.</p>
+<table>
+  <tr><th>Source</th><th>Parts you can move</th></tr>
+  <tr><td>Webcam (+ microphone)</td><td>Expressions, blinks, mouth, gaze, head and neck. No other software is needed.</td></tr>
+  <tr><td>VMC software</td><td>Receives from VSeeFace and similar software. From full-body tracking software, you can also receive the body, arms, fingers and legs.</td></tr>
+</table>
+<figure class="shot" data-src="../images/en/tracking-menu.png" data-what="The Tracking menu"></figure>
+
+<h2 id="webcam">Moving with a webcam</h2>
+<ol>
+  <li>Turn on “Use” under “Webcam” in “Tracking”.</li>
+  <li>If you have several cameras, choose one in “Camera”.</li>
+  <li>Look straight at the camera and click “Set current face direction as front”.</li>
+</ol>
+<p>The video is used only on this PC and is never sent anywhere.</p>
+<table>
+  <tr><th>Setting</th><th>Description</th></tr>
+  <tr><td>FPS / Resolution</td><td>Lower them if the app runs slowly. Lower resolution is lighter, but tracking gets harder when you are far from the camera.</td></tr>
+  <tr><td>Mirror</td><td>When ON, the character moves like a mirror image.</td></tr>
+  <tr><td>Blink sensitivity</td><td>Raise it if the character's eyes don't close when you close yours; lower it if they close while yours are open.</td></tr>
+  <tr><td>Close both eyes together</td><td>The character never closes just one eye (no winking; winks from expression keys still work).</td></tr>
+  <tr><td>Mouth sensitivity</td><td>Raise it if the mouth opens too little.</td></tr>
+</table>
+
+<h3 id="lipsync">Lip sync (microphone)</h3>
+<p>Recognizes “A, I, U, E, O” from your voice and moves the mouth. The audio is used only on this PC and is never sent anywhere.</p>
+<ul>
+  <li><b>Microphone</b>: choose the microphone to use.</li>
+  <li><b>Mic sensitivity</b>: raise it if the mouth doesn't move when you speak; lower it if the mouth moves when you are silent.</li>
+  <li><b>Mouth source</b>: with “Camera when silent”, the voice moves the mouth while you speak and the camera moves it while you are silent (silent mouth movements are shown too). With “Voice only”, only your voice moves the mouth.</li>
+</ul>
+
+<h3 id="webcam-body">Moving the body with the webcam</h3>
+<p>These work when “Head &amp; neck” comes from the webcam.</p>
+<ul>
+  <li><b>Turn with the head</b>: the upper body turns a little toward where the head turns.</li>
+  <li><b>Sway side to side</b>: when your face moves left or right in the camera, the upper body leans that way.</li>
+</ul>
+
+<h2 id="vmc-recv">Receiving from VMC software</h2>
+<p>Steps for VSeeFace:</p>
+<ol>
+  <li>In VSeeFace's settings (General settings), turn on the <b>sender</b> under “VMC protocol”.</li>
+  <li>Set the destination port to the same number as VRMPoseLink's “<b>Receive port</b>” (default <b>39540</b>).</li>
+  <li>In VRMPoseLink, turn on “Use” under “Receive from VMC software” in “Tracking”.</li>
+</ol>
+<p>You can receive from other VMC-compatible software, such as full-body tracking software, in the same way.</p>
+<figure class="shot" data-src="../images/en/tracking-vseeface.png" data-what="VSeeFace's VMC protocol settings (sender ON, port matching VRMPoseLink's Receive port)"></figure>
+
+<h2 id="parts">Source per body part</h2>
+<p>For each body part, choose “Webcam”, “VMC” or “Off”. Parts set to “Off” keep the pose you made.</p>
+<p>Common combinations can be switched together with buttons.</p>
+<table>
+  <tr><th>Button</th><th>Parts moved</th></tr>
+  <tr><td>Face only</td><td>Expressions, blinks and mouth / gaze / head and neck</td></tr>
+  <tr><td>Upper body</td><td>Face only + spine and chest / arms and hands / fingers</td></tr>
+  <tr><td>Full body</td><td>Upper body + hips (rotation and position) / legs and feet</td></tr>
+</table>
+<div class="note"><p>A webcam can only track the face and head. Receive the body from VMC software (such as full-body tracking). Moving “Head &amp; neck” or “Spine &amp; chest” changes the perspective slightly.</p></div>
+
+<h3 id="hand-mode">Hand mode</h3>
+<p>Choose how each hand behaves when the head or body moves (left and right are from the character's point of view).</p>
+<table>
+  <tr><th>Option</th><th>Main use</th></tr>
+  <tr><td>Moves with body</td><td>The usual behavior.</td></tr>
+  <tr><td>Fixed in place</td><td>For a hand resting on a desk or anything else that should not move.</td></tr>
+  <tr><td>Follows head</td><td>For a hand touching the face or anything else that should move with the head.</td></tr>
+</table>
+<p>You can also switch with keys: <kbd>Q</kbd> (left hand) and <kbd>E</kbd> (right hand). Even when the arms are received from VMC, hands set to “Fixed” or “Follows head” take priority.</p>
+
+<h2 id="expr-keys">Expression keys</h2>
+<p>Press a key to show an expression. Press it again to go back (the same idea as VSeeFace's expression shortcuts). Set them in “Expression keys…” under “Tracking” or in the “Expression keys” section of “Shortcuts”.</p>
+<ul>
+  <li>They work even while you are using OBS or a game. For this reason, combine them with <kbd>Ctrl</kbd> or <kbd>Alt</kbd> (F13–F24, often used with Stream Deck, can be used on their own).</li>
+  <li>No keys are assigned by default.</li>
+  <li>Keys are remembered by expression name, so “Happy”, “Angry” and so on keep the same keys even if you change models.</li>
+  <li>In the same section, you can also assign keys to “Reset expression”, “Set current face direction as front”, “Studio mode” and “Send to stream”.</li>
+</ul>
+<div class="warn"><p>If a key is also used by VSeeFace or other software, one of them may stop working.</p></div>
+
+<h2 id="live-window">The “Live controls” window</h2>
+<p>The first time you turn on tracking, the “Live controls” window appears. It gathers the controls you often use while streaming.</p>
+<ul>
+  <li>Tracking ON/OFF</li>
+  <li>Studio mode and “Send to stream” (<a href="obs.html#studio">Studio mode</a>)</li>
+  <li>Set the face direction as front, lip sync, close both eyes together (while using the webcam)</li>
+  <li>Expressions shown with expression keys, and “Reset expression”</li>
+  <li>Whether to use head and neck / spine and chest, the hand mode and the hand shape of each hand</li>
+  <li><b>Gaze offset</b>: adds an angle to the received gaze. Use it to adjust the direction of the eyes slightly.</li>
+</ul>
+<figure class="shot" data-src="../images/en/tracking-live.png" data-what="The Live controls window"></figure>
 </main>
 <script src="../assets/site.js"></script>
 </body>

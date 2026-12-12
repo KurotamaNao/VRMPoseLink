@@ -3,14 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Pose settings | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="pose">
 <main>
 <h1>Pose settings</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/pose.html">日本語のページを見る</a></p></div>
+<p class="lead">What you can do in the “Pose” panel. For how to move parts with the mouse, see <a href="basics.html">How to pose</a>.</p>
+
+<div class="first">
+<ul>
+  <li><b>Hand shapes</b>: switch with buttons such as <b>Fist, Open and Peace</b> under “Left hand shape” and “Right hand shape” (you can also use the <kbd>A</kbd> and <kbd>D</kbd> keys).</li>
+  <li><b>Lying and sitting poses</b>: start from “Sit on a chair”, “Lie on back” or “Lie on side” to make them efficiently.</li>
+  <li><b>Hair strands</b>: drag a strand to pin it in that shape.</li>
+</ul>
+</div>
+
+<h2 id="presets">Preset poses</h2>
+<p>The “Sit on a chair”, “Lie on back” and “Lie on side” buttons let you start from those poses. “T-pose” and “A-pose” return the model to its initial posture.</p>
+
+<h2 id="hands">Hand shapes</h2>
+<p><b>Relaxed, Fist, Open and Peace</b> under “Left hand shape” and “Right hand shape” change only the fingers to that shape (the arm and wrist stay as they are).</p>
+<ul>
+  <li>Click the lit button again to return to the hand you had before.</li>
+  <li><b>Right-click</b> a button to overwrite it with the current finger shape (buttons marked * have been overwritten; they work for both hands).</li>
+  <li>You can also switch with keys: <kbd>A</kbd> (left hand) and <kbd>D</kbd> (right hand).</li>
+</ul>
+
+<h2 id="hair">Hair strands</h2>
+<p>Drag a hair strand and it bends along. A strand you moved stops swaying and stays pinned in that shape.</p>
+<ul>
+  <li>To let it sway again, select the strand and click “Release this strand”. To release all strands, click “Release all hair strands”.</li>
+  <li>To sway pinned strands in the wind, turn on “Also sway pinned hair strands in the wind, keeping their shape” under “Wind” in <a href="effects.html">Effects</a>.</li>
+</ul>
+
+<h2 id="pose-opts">Advanced</h2>
+<table>
+  <tr><th>Setting</th><th>Description</th></tr>
+  <tr><td>Show rotation ring on the selected part</td><td>When OFF, the rotation ring is not shown.</td></tr>
+  <tr><td>Keep feet in place when moving the hips</td><td>When ON, the knees bend naturally when you lower the hips.</td></tr>
+  <tr><td>Show root ring (moves the whole body) at the feet</td><td>Shows the blue ring at the feet.</td></tr>
+  <tr><td>Keep the body above the floor</td><td>OFF by default (because you may want to sink the body below the floor).</td></tr>
+  <tr><td>Don't grab hair</td><td>Grabs the face or body behind the hair (<kbd>H</kbd>).</td></tr>
+  <tr><td>Show hair bones in Bone mode</td><td>Also shows hair bones when the grab mode is “Bone”.</td></tr>
+  <tr><td>Freeze swaying parts (hair, skirts, etc.)</td><td>Stops the physics-based swaying.</td></tr>
+</table>
 </main>
 <script src="../assets/site.js"></script>
 </body>

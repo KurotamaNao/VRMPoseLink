@@ -3,14 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>FAQ | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="faq">
 <main>
 <h1>FAQ</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/faq.html">日本語のページを見る</a></p></div>
+<p class="lead">Things to check when something does not work.</p>
+
+<div class="first">
+<ul>
+  <li>Joints don't bend the way you want: turn off joint limits with <kbd>L</kbd>.</li>
+  <li>The camera doesn't move: turn off “Lock camera” in the “Camera” panel.</li>
+  <li>Hair is in the way and you can't grab the face: press <kbd>H</kbd> (Don't grab hair).</li>
+  <li>Nothing shows in OBS: check that the app is running and that “Local file” is unchecked.</li>
+</ul>
+</div>
+
+<h2 id="model">Models</h2>
+<h3>Is there anything to watch out for when exporting from VRoid?</h3>
+<p>If you use “Pupil bounce” in Effects, we recommend keeping “Delete transparent meshes” OFF in the export settings. When it is ON, the shape of the eye parts changes and the pupil bounce may not work well.</p>
+<h3>Where are loaded models stored?</h3>
+<p>So that you can open them from “Recent models”, copies of the models you load are stored in <code>%APPDATA%\VRMPoseLink</code>. Delete this folder when you give away or dispose of your PC (<a href="start.html#uninstall">Uninstalling</a>).</p>
+
+<h2 id="grab">Grabbing and moving</h2>
+<h3>Hair is in the way and I can't grab the face or body</h3>
+<p>Press <kbd>H</kbd> (Don't grab hair) to grab the face or body behind the hair. You can also switch the grab mode to “Bone” and select the bone.</p>
+<h3>Dragging the body moves the camera / moving the camera moves the body</h3>
+<p>Check the grab mode (switch with <kbd>Tab</kbd>). In “Camera only” the body cannot be grabbed; in “Mesh” or “Bone”, dragging over the body moves a part. To move only the camera, drag the background or switch the grab mode to “Camera only” (<a href="basics.html#select">Grab modes</a>).</p>
+<h3>Joints don't bend in the direction I want</h3>
+<p>When “Joint limits” is ON, joints only bend within a natural human range. Press <kbd>L</kbd> to turn it off and bend them freely.</p>
+<h3>The camera doesn't move</h3>
+<p>Check that “Lock camera” in the “Camera” panel is not ON.</p>
+<h3>The hair sinks into the floor / doesn't spread out</h3>
+<p>Place a “Collision cube” on the floor so that only the hair spreads out on top of it (<a href="objects.html">3D objects</a>).</p>
+
+<h2 id="obs">OBS</h2>
+<h3>Nothing shows in OBS</h3>
+<ul>
+  <li>Check that VRMPoseLink is running. The stream view is shown only while it is running.</li>
+  <li>Check that “Local file” in the browser source is unchecked.</li>
+  <li>Paste the URL copied with “Copy” in “Streaming”.</li>
+</ul>
+<h3>The character appears small / is cut off</h3>
+<p>Set the “Width” and “Height” of the browser source to the same ratio as the app's “Aspect ratio” in “Appearance” (<a href="obs.html#size">Width and height</a>).</p>
+<h3>The background is not transparent</h3>
+<p>Set “Stream view background” in “Streaming” to “Transparent”. With “Current background color” or “Current background (with image)”, the background is shown.</p>
+
+<h2 id="tracking">Tracking and VMC</h2>
+<h3>Can't connect to VSeeFace</h3>
+<ul>
+  <li>When receiving: check that VSeeFace's “sender” is ON and that its port matches VRMPoseLink's “Receive port”.</li>
+  <li>When sending: check that VSeeFace's “receiver” is ON and that its port matches VRMPoseLink's “Send port”.</li>
+  <li>Check that the “Use” / “Send” switches in VRMPoseLink are ON.</li>
+</ul>
+<h3>The face doesn't move correctly with the webcam</h3>
+<p>Look straight at the camera and click “Set current face direction as front”. Adjust blinks and mouth movement with their sensitivity settings (<a href="tracking.html#webcam">Webcam</a>).</p>
+<h3>Expression keys don't work</h3>
+<ul>
+  <li>Expression keys must be combined with <kbd>Ctrl</kbd> or <kbd>Alt</kbd> (F13–F24 can be used on their own).</li>
+  <li>If other software (such as VSeeFace) uses the same key, it may not be possible to register it. Assign a different key.</li>
+</ul>
+
+<h2 id="perf">Performance</h2>
+<h3>The app runs slowly</h3>
+<ul>
+  <li>Turn off effects you are not using, such as “Cast shadows”, “Darken near the camera” and “Depth of field”.</li>
+  <li>When using shadows, lowering “Shadow detail” makes them lighter.</li>
+  <li>When using the webcam, lower the FPS and resolution.</li>
+</ul>
+
+<h2 id="other">Other</h2>
+<h3>I want to move my settings to another PC</h3>
+<p>Export them with “File → Transfer settings” and import them on the new PC (<a href="save.html#settings-move">Transfer settings</a>).</p>
+<h3>I want to update to a new version</h3>
+<p>Extract the zip file of the new version and replace the old folder with it. Your settings are kept (<a href="start.html#update">Updating</a>).</p>
 </main>
 <script src="../assets/site.js"></script>
 </body>

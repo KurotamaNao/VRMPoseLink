@@ -3,14 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Effects | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="effects">
 <main>
 <h1>Effects</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/effects.html">日本語のページを見る</a></p></div>
+<p class="lead">What you can do in the “Effects” panel. Create the look of the scene with wind, lights, shadows, depth of field, particles and more.</p>
+
+<div class="first">
+<ul>
+  <li><b>Moving the light</b>: <kbd>Ctrl</kbd>+left-drag on the screen changes the direction of the light. Drag sideways to move the light around left / right, and up / down to change its height. Set brightness, color and shadows in “Light”.</li>
+  <li><b>Pupil bounce (recommended)</b>: right after a blink, the pupils briefly round out and spring back, and the highlights sway a moment later. Check the motion with “Test bounce”.</li>
+  <li><b>Depth of field</b>: focus on the face, the left hand, the right hand and so on, and blur what is in front of or behind it. Move the focus distance slider in “Manual” for a focus pull.</li>
+  <li>For every effect, turn the switch ON and set the strength with the sliders. <b>Double-click</b> a slider to reset it.</li>
+</ul>
+</div>
+
+<h2 id="list">Effects</h2>
+<p>Every effect is set with an ON/OFF switch and sliders. Double-click a slider or click ↺ to reset it. “Reset effects” returns all effects to their initial state.</p>
+<table>
+  <tr><th>Effect</th><th>Description</th></tr>
+  <tr><td>Wind</td><td>Makes the hair and other parts flow in the wind. Choose “Head only (hair, etc.)” or all swaying parts.</td></tr>
+  <tr><td>Gravity direction</td><td>Set “Up / down” to + to make the hair and skirt float.</td></tr>
+  <tr><td>Hair sway (fluffiness)</td><td>Sets softness, weight and more. 50% is the model's original setting for each. For a soft, fluffy sway, raise softness and sway duration, lower weight, and combine it with a gentle wind.</td></tr>
+  <tr><td>Breathing</td><td>The chest and shoulders slowly rise and fall.</td></tr>
+  <tr><td>Light</td><td>Sets the direction, brightness and color of the light. <b>Cast shadows</b> (shadows of the bangs on the face, of the arms on the body) are also set here. You can choose the shadow detail, the shadow color (pick a color / the model's shade color) and whether to cast shadows on the face. You can also change the light direction with <kbd>Ctrl</kbd>+left-drag.</td></tr>
+  <tr><td>Darken near the camera</td><td>Hands and body right in front of the camera get darker. “Show black where the camera clips into the body” is also set here (fills the cut surface).</td></tr>
+  <tr><td>Depth of field</td><td>Things get blurrier the farther they are in front of or behind the focus point. Choose the focus from Screen center, Face, Character's left hand, right hand or Manual. In “Manual”, move the focus distance slider for a focus pull. If you use a <a href="display.html">background image</a>, it is blurred as much as the farthest object (also on the stream view and in exported images).</td></tr>
+  <tr><td>Pupil bounce</td><td>Right after a blink, the pupils briefly round out and spring back, and the highlights sway a moment later. Check it with “Test bounce”.</td></tr>
+  <tr><td>Rim light (edge glow)</td><td>Makes the outline of the body glow. You can choose the color.</td></tr>
+  <tr><td>Particles (dust and light)</td><td><b>Dust</b>: small particles lit by the light drift slowly (in the light's color). <b>Light particles</b>: sparkling particles in a color you choose.</td></tr>
+</table>
+<div class="note"><p>Shadows, Darken near the camera and Depth of field are not calculated when OFF, so they cost no performance. If the app runs slowly, turn off effects you are not using.</p></div>
+<div class="note"><p>If you use “Pupil bounce”, we recommend keeping “Delete transparent meshes” OFF when exporting from VRoid Studio. When it is ON, the shape of the eye parts changes and the pupil bounce may not work well.</p></div>
 </main>
 <script src="../assets/site.js"></script>
 </body>

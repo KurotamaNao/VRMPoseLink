@@ -3,14 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Saving &amp; exporting | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="save">
 <main>
-<h1>Saving & exporting</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/save.html">日本語のページを見る</a></p></div>
+<h1>Saving &amp; exporting</h1>
+<p class="lead">What you can do in the “File” menu at the top.</p>
+
+<div class="first">
+<ul>
+  <li>Save your work with <kbd>Ctrl</kbd>+<kbd>S</kbd>, and open saved work with <kbd>Ctrl</kbd>+<kbd>O</kbd>.</li>
+  <li>To make an image, use “File → Export image (PNG)”. The background can be transparent.</li>
+  <li>To save only the pose, use “File → Export pose (VRMA)”.</li>
+</ul>
+</div>
+<figure class="shot" data-src="../images/en/save-menu.png" data-what="The File menu opened"></figure>
+
+<h2 id="project">Saving and opening projects</h2>
+<p>Save your current work to a file and continue later.</p>
+<table>
+  <tr><th>Menu</th><th>Key</th></tr>
+  <tr><td>Open project…</td><td><kbd>Ctrl</kbd>+<kbd>O</kbd></td></tr>
+  <tr><td>Save</td><td><kbd>Ctrl</kbd>+<kbd>S</kbd></td></tr>
+  <tr><td>Save as…</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd></td></tr>
+</table>
+<p>The name of the open project is shown at the top of the menu.</p>
+
+<h2 id="models">Loading models</h2>
+<ul>
+  <li><b>Load model (VRM)…</b>: choose a .vrm file. You can also drag &amp; drop it onto the screen.</li>
+  <li><b>Recent models</b>: choose from models you loaded before.</li>
+  <li><b>Favorite models</b>: keep models you use often here.</li>
+</ul>
+
+<h2 id="png">Exporting an image (PNG)</h2>
+<p>“File → Export image (PNG)” saves the current view as an image.</p>
+<ul>
+  <li><b>Size</b>: choose the size of the image.</li>
+  <li><b>Background</b>: choose from Transparent / Current background color / Current background (with image).</li>
+</ul>
+<p>Click “Save image…” and choose where to save it.</p>
+
+<h2 id="vrma">Loading and exporting poses (VRMA)</h2>
+<p>“File → Load pose (VRMA)…” loads a VRMA file from a pose pack so you can adjust it. “File → Export pose (VRMA)…” saves the current pose. For details, see <a href="vrma.html">Loading VRMA poses</a>.</p>
+
+<h2 id="settings-move">Transfer settings</h2>
+<p>“File → Transfer settings” packs your shortcuts, window layout, top-left buttons, hand shapes, bookmarks, saved cameras and more into one file. Use it to move to another PC.</p>
+<ol>
+  <li>On your current PC, click “Export…” and save the file.</li>
+  <li>On the new PC, choose the file with “Import…”.</li>
+</ol>
 </main>
 <script src="../assets/site.js"></script>
 </body>

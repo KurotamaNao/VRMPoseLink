@@ -3,14 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Showing it in OBS | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="obs">
 <main>
 <h1>Showing it in OBS</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/obs.html">日本語のページを見る</a></p></div>
+<p class="lead">Enter a URL in an OBS browser source to show the character in your stream. With a transparent background, you can layer it over other scenes.</p>
+
+<div class="first">
+<ol>
+  <li>Open “<b>Streaming</b>” in the app and click “<b>Copy</b>” next to the URL.</li>
+  <li>In OBS, choose “Add source → <b>Browser</b>” and paste it into the URL field (leave “Local file” unchecked).</li>
+  <li>Set the width and height to match the app's “Aspect ratio” (for example, 1080 × 1920 for vertical streams).</li>
+</ol>
+<p>The background is transparent by default. The stream view is shown only while the app is running.</p>
+</div>
+
+<div class="warn"><p>The stream view is shown only while VRMPoseLink is running. Start the app before you start streaming.</p></div>
+
+<h2 id="url">1. Copy the URL</h2>
+<p>Open “Streaming” at the top and click “Copy” next to the URL under “Show on stream”.</p>
+<figure class="shot" data-src="../images/en/obs-url.png" data-what="The Streaming menu with the URL and the Copy button"></figure>
+
+<h2 id="source">2. Add a browser source in OBS</h2>
+<ol>
+  <li>Click + under “Sources” in OBS and choose “Browser”.</li>
+  <li>Enter a name and click “OK”.</li>
+  <li>Paste the copied address into “URL”.</li>
+  <li>Leave “Local file” unchecked.</li>
+  <li>Enter the “Width” and “Height” (see the next section) and click “OK”.</li>
+</ol>
+<figure class="shot" data-src="../images/en/obs-source.png" data-what="The OBS browser source properties (URL, width, height)"></figure>
+
+<h2 id="size">3. Width and height</h2>
+<p>Set the “Width” and “Height” of the browser source to the same aspect ratio as the app's “Aspect ratio” in the <a href="display.html">Appearance</a> panel.</p>
+<table>
+  <tr><th>Aspect ratio</th><th>Example width × height</th></tr>
+  <tr><td>16:9 (landscape)</td><td>1920 × 1080</td></tr>
+  <tr><td>9:16 (portrait, vertical streams)</td><td>1080 × 1920</td></tr>
+  <tr><td>1:1 (square)</td><td>1080 × 1080</td></tr>
+</table>
+<p>If the ratios differ, the character may appear small or be cut off.</p>
+
+<h2 id="bg">Background</h2>
+<p>Choose it with “<b>Stream view background</b>” under “Streaming”.</p>
+<table>
+  <tr><th>Option</th><th>Main use</th></tr>
+  <tr><td>Transparent</td><td>The usual choice. Layers only the character over other scenes.</td></tr>
+  <tr><td>Green (for chroma key)</td><td>For chroma keying.</td></tr>
+  <tr><td>Current background color</td><td>Shows the background color set in “Appearance”.</td></tr>
+  <tr><td>Current background (with image)</td><td>Also shows the background image set in “Appearance”. When depth of field is ON, the background image is shown blurred.</td></tr>
+</table>
+<p>Turn on “Show the floor grid on stream too” to show the grid as well.</p>
+<p>The following are <b>not shown</b> on stream: the outlines of 3D object boxes and spheres, rotation rings, the Guide and other editing aids. The background image is shown only with “Current background (with image)”.</p>
+
+<h2 id="smooth">Adjusting the pose while streaming</h2>
+<p><b>Pose smoothing on stream</b>: when you adjust the pose while streaming, the stream view follows smoothly with this much delay. At 0% changes are shown immediately. Head and expressions received from tracking are shown immediately.</p>
+
+<h2 id="studio">Studio mode</h2>
+<p>Use this to make a pose without showing it on stream, and show it once it is finished. Turn on “Studio mode” in “Streaming” or the “Live controls” window.</p>
+<ul>
+  <li>While it is ON, the pose, camera, expressions and other changes you make are not shown on stream. A bar appears at the top of the screen so you can see whether the editor differs from the stream view.</li>
+  <li>Click “Send to stream” to send the current state to the stream view. Choose “Smooth” (at the pose smoothing speed) or “Cut”.</li>
+  <li>Face motion (tracking) and expression keys keep showing on stream during studio mode.</li>
+  <li>You can assign keys to Studio mode ON/OFF and “Send to stream” (in the “Expression keys” section of “Shortcuts”; they also work while you are using OBS).</li>
+</ul>
+<figure class="shot" data-src="../images/en/obs-studio.png" data-what="The bar at the top of the screen in studio mode"></figure>
 </main>
 <script src="../assets/site.js"></script>
 </body>

@@ -3,14 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Bookmarks, history &amp; quick cameras | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="bookmarks">
 <main>
-<h1>Bookmarks, history & cameras</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/bookmarks.html">日本語のページを見る</a></p></div>
+<h1>Bookmarks, history &amp; quick cameras</h1>
+<p class="lead">Save poses and views you made and recall them instantly. This is also useful for switching poses while streaming.</p>
+
+<div class="first">
+<ul>
+  <li>When you have a pose you want to keep, press <kbd>P</kbd> to add a bookmark.</li>
+  <li><b>Click</b> a bookmark in “History &amp; bookmarks” at the bottom right to return to that state.</li>
+  <li>Save a camera position by clicking an empty slot in “Quick cameras”, and switch with <kbd>Shift</kbd>+<kbd>1</kbd>–<kbd>6</kbd>.</li>
+</ul>
+</div>
+
+<h2 id="pins">Bookmarks</h2>
+<p>Bookmarks save the current state. They are in the “History &amp; bookmarks” window.</p>
+<ul>
+  <li>Add one with “📌 Add bookmark” or <kbd>P</kbd>.</li>
+  <li>Click a bookmark to return to that state.</li>
+  <li>Drag bookmarks to reorder them.</li>
+</ul>
+<h3>What bookmarks restore</h3>
+<table>
+  <tr><th>Option</th><th>Restores</th><th>Main use</th></tr>
+  <tr><td>Everything</td><td>Pose, expression and gaze, camera, face perspective correction and effects</td><td>Recreating a picture</td></tr>
+  <tr><td>Pose only</td><td>Only the pose (including hair strand shapes). The camera and the rest stay as they are</td><td>Switching poses while streaming</td></tr>
+</table>
+<p><b>Effect transition time</b>: when restoring with “Everything”, effects with sliders (rim light strength, light direction and color, wind, etc.) change gradually over this many seconds. At 0 they switch instantly.</p>
+<figure class="shot" data-src="../images/en/bookmarks-pins.png" data-what="The History &amp; bookmarks window with several bookmarks"></figure>
+
+<h2 id="history">History</h2>
+<p>Your actions so far are listed at the bottom of the “History &amp; bookmarks” window. Click one to return to that point. Drag the edge of the window up or down to change its height.</p>
+
+<h2 id="quick-camera">Quick cameras</h2>
+<p>You can save up to 6 camera positions. The pose does not change.</p>
+<ul>
+  <li>Click an empty slot to save the current camera (including the face perspective correction settings).</li>
+  <li>Click a saved slot to switch to that camera.</li>
+</ul>
+<table>
+  <tr><th>Key</th><th>Action</th></tr>
+  <tr><td><kbd>Shift</kbd>+<kbd>1</kbd>–<kbd>6</kbd></td><td>Switch to camera 1–6</td></tr>
+  <tr><td><kbd>Alt</kbd>+<kbd>1</kbd>–<kbd>6</kbd></td><td>Save the current camera to 1–6</td></tr>
+</table>
 </main>
 <script src="../assets/site.js"></script>
 </body>

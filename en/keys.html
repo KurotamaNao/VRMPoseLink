@@ -3,14 +3,87 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Keyboard shortcuts | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="keys">
 <main>
 <h1>Keyboard shortcuts</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/keys.html">日本語のページを見る</a></p></div>
+<p class="lead">The list of keys (defaults) and how to change them.</p>
+
+<div class="first">
+<ul>
+  <li>Frequently used keys: <kbd>G</kbd> grab and move / <kbd>R</kbd> rotate / <kbd>Esc</kbd> deselect / <kbd>Tab</kbd> change grab mode / <kbd>P</kbd> add bookmark / <kbd>Ctrl</kbd>+<kbd>Z</kbd> undo</li>
+  <li>To change a key, open “<b>Shortcuts</b>” at the top, click the button of the action, then press the key you want to use.</li>
+</ul>
+</div>
+
+<h2 id="list">Key list (defaults)</h2>
+<p>Actions marked “None” have no key by default. Assign one in “Shortcuts” if you need it.</p>
+<h3>Pose</h3>
+<table>
+  <tr><th>Key</th><th>Action</th></tr>
+  <tr><td><kbd>L</kbd></td><td>Joint limits ON/OFF</td></tr>
+  <tr><td><kbd>M</kbd></td><td>Face perspective correction ON/OFF</td></tr>
+  <tr><td><kbd>Tab</kbd></td><td>Change grab mode (Mesh → Bone → 3D objects → Camera only)</td></tr>
+  <tr><td><kbd>H</kbd></td><td>Don't grab hair</td></tr>
+  <tr><td><kbd>T</kbd> (hold)</td><td>Drag a part to twist it</td></tr>
+  <tr><td><kbd>F</kbd> (hold)</td><td>Drag a part to rotate only that joint</td></tr>
+  <tr><td><kbd>P</kbd></td><td>Add bookmark</td></tr>
+  <tr><td><kbd>G</kbd></td><td>Move (Blender-style)</td></tr>
+  <tr><td><kbd>R</kbd></td><td>Rotate (Blender-style)</td></tr>
+  <tr><td><kbd>S</kbd></td><td>Scale (Blender-style, 3D objects only)</td></tr>
+  <tr><td><kbd>Shift</kbd>+<kbd>D</kbd></td><td>Duplicate selected 3D objects</td></tr>
+</table>
+<h3>Streaming</h3>
+<table>
+  <tr><th>Key</th><th>Action</th></tr>
+  <tr><td>None</td><td>Receive from VMC software ON/OFF</td></tr>
+  <tr><td><kbd>Q</kbd></td><td>Left hand mode (With body → Fixed → Follow head)</td></tr>
+  <tr><td><kbd>E</kbd></td><td>Right hand mode (With body → Fixed → Follow head)</td></tr>
+  <tr><td><kbd>A</kbd></td><td>Cycle left hand shape (Relaxed → Fist → Open → Peace)</td></tr>
+  <tr><td><kbd>D</kbd></td><td>Cycle right hand shape (Relaxed → Fist → Open → Peace)</td></tr>
+  <tr><td>None</td><td>Set the left or right hand directly to Relaxed, Fist, Open or Peace (8 actions)</td></tr>
+</table>
+<h3>Camera</h3>
+<table>
+  <tr><th>Key</th><th>Action</th></tr>
+  <tr><td><kbd>↑</kbd> <kbd>↓</kbd> (while held)</td><td>Tilt the camera up / down in place</td></tr>
+  <tr><td><kbd>←</kbd> <kbd>→</kbd> (while held)</td><td>Turn the camera left / right in place</td></tr>
+  <tr><td><kbd>Shift</kbd>+<kbd>1</kbd>–<kbd>6</kbd></td><td>Switch to quick camera 1–6</td></tr>
+  <tr><td><kbd>Alt</kbd>+<kbd>1</kbd>–<kbd>6</kbd></td><td>Save the current camera to quick camera 1–6</td></tr>
+</table>
+<p>When a part is selected, the arrow keys move that part a little at a time instead.</p>
+<h3>Fixed keys</h3>
+<table>
+  <tr><th>Key</th><th>Action</th></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Undo</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>Y</kbd>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd></td><td>Redo</td></tr>
+  <tr><td><kbd>Esc</kbd></td><td>Deselect</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>O</kbd></td><td>Open project</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>S</kbd></td><td>Save</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd></td><td>Save as</td></tr>
+</table>
+<h3>Mouse</h3>
+<table>
+  <tr><th>Action</th><th>Result</th></tr>
+  <tr><td>Drag a part</td><td>Move / rotate (<a href="basics.html#move">How to pose</a>)</td></tr>
+  <tr><td><kbd>Shift</kbd>+drag</td><td>Move slowly and precisely</td></tr>
+  <tr><td>Left-drag / right-drag / wheel on the background</td><td>Orbit / pan / move closer or farther</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+left-drag</td><td>Light direction</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+right-drag</td><td>Turn the camera in place</td></tr>
+</table>
+
+<h2 id="change">Changing keys</h2>
+<ol>
+  <li>Open “<b>Shortcuts</b>” at the top.</li>
+  <li>Click the key button of the action, then press the key you want to use. You can combine it with <kbd>Shift</kbd>, <kbd>Ctrl</kbd> or <kbd>Alt</kbd>.</li>
+  <li>Press <kbd>Esc</kbd> to cancel, or × to set it to “None”.</li>
+</ol>
+<p>If you assign a key already used by another action, that action is set to “None”. “Reset to defaults” returns all keys to the defaults. Avoid keys used by other software, such as VSeeFace's expression shortcuts.</p>
+<p>For expression keys, see <a href="tracking.html#expr-keys">Expression keys</a>.</p>
+<figure class="shot" data-src="../images/en/keys-settings.png" data-what="The Shortcuts window"></figure>
+<p>For the placement of panels, floating windows and top-left buttons, see <a href="layout.html">Arranging the screen</a>.</p>
 </main>
 <script src="../assets/site.js"></script>
 </body>

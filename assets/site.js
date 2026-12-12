@@ -3,33 +3,33 @@
 // 各ページは <body data-lang="ja" data-page="obs"> のように、言語とページのIDを書いておく。
 
 const PAGES = [
-  { id: 'index',     ja: 'VRMPoseLinkとは',            en: 'What is VRMPoseLink',          descJa: 'アプリの概要とできること' },
-  { id: 'start',     ja: 'はじめかた',                  en: 'Getting started',               descJa: '動作環境・インストール・警告画面・モデルの読み込み' },
-  { id: 'basics',    ja: 'ポーズの動かし方（基本操作）', en: 'Posing basics',                 descJa: '部位をつかんで動かす・回す、カメラとライトの操作' },
-  { id: 'vrma',      ja: 'VRMAのポーズを読み込む',      en: 'Loading VRMA poses',            descJa: '配布されているポーズを読み込んで調整する' },
-  { id: 'layout',    ja: '画面を使いやすくする',        en: 'Arranging the screen',          descJa: '右の欄と小窓の切り替え、左上のボタン' },
-  { id: 'pose',      ja: 'ポーズの設定',                en: 'Pose settings',                 descJa: '決まったポーズ・手の形・髪の房・こまかい設定' },
-  { id: 'face',      ja: '目線・表情',                  en: 'Gaze & expressions',            descJa: 'カメラ目線・表情・まばたきの補正' },
-  { id: 'camera',    ja: 'カメラ設定',                  en: 'Camera settings',               descJa: '焦点距離・傾き・顔パース補正' },
-  { id: 'effects',   ja: '演出',                        en: 'Effects',                       descJa: '風・ライト・影・ぼかし・リムライト・パーティクル' },
-  { id: 'display',   ja: '画面の見た目',                en: 'Display',                       descJa: '画面の比率・背景の色・背景の画像' },
-  { id: 'objects',   ja: '3Dオブジェクト',              en: '3D objects',                    descJa: '当たりキューブ・吐息・湯気' },
-  { id: 'bookmarks', ja: 'しおり・履歴・クイックカメラ', en: 'Bookmarks, history & cameras',  descJa: '作ったポーズや視点の記録と呼び出し' },
-  { id: 'save',      ja: '保存と書き出し',              en: 'Saving & exporting',            descJa: 'プロジェクト・画像（PNG）・ポーズ（VRMA）・設定の引っ越し' },
-  { id: 'obs',       ja: 'OBSに映す',                   en: 'Showing it in OBS',             descJa: 'ブラウザソースの設定・背景・スタジオモード' },
-  { id: 'tracking',  ja: 'トラッキング（Webカメラ・VMC）', en: 'Tracking (webcam & VMC)',    descJa: 'Webカメラ・マイク・VSeeFaceなどによる操作、表情キー' },
-  { id: 'vmc',       ja: 'VMC対応ソフトへ送る',         en: 'Sending to VMC apps',           descJa: '作ったポーズをVSeeFaceなどへ送信する' },
-  { id: 'keys',      ja: 'キー設定',                    en: 'Keyboard shortcuts',            descJa: 'キーの一覧（初期設定）と変更方法' },
-  { id: 'license',   ja: 'ライセンス',                  en: 'License',                       descJa: 'ライセンスキーの入れ方' },
-  { id: 'faq',       ja: 'よくある質問',                en: 'FAQ',                           descJa: 'うまく動作しないときの確認事項' },
-  { id: 'changes',   ja: '更新履歴',                    en: 'Changelog',                     descJa: 'バージョンごとの変更点' },
+  { id: 'index',     ja: 'VRMPoseLinkとは',            en: 'What is VRMPoseLink',          descEn: 'Overview and what you can do', descJa: 'アプリの概要とできること' },
+  { id: 'start',     ja: 'はじめかた',                  en: 'Getting started',               descEn: 'Requirements, installation, the Windows warning and loading a model', descJa: '動作環境・インストール・警告画面・モデルの読み込み' },
+  { id: 'basics',    ja: 'ポーズの動かし方（基本操作）', en: 'How to pose (basics)',                 descEn: 'Moving and rotating parts, camera and light controls', descJa: '部位をつかんで動かす・回す、カメラとライトの操作' },
+  { id: 'vrma',      ja: 'VRMAのポーズを読み込む',      en: 'Loading VRMA poses',            descEn: 'Load a pose from a pose pack and adjust it', descJa: '配布されているポーズを読み込んで調整する' },
+  { id: 'layout',    ja: '画面を使いやすくする',        en: 'Arranging the screen',          descEn: 'Panels, floating windows and top-left buttons', descJa: '右の欄と小窓の切り替え、左上のボタン' },
+  { id: 'pose',      ja: 'ポーズの設定',                en: 'Pose settings',                 descEn: 'Preset poses, hand shapes, hair strands, advanced', descJa: '決まったポーズ・手の形・髪の房・こまかい設定' },
+  { id: 'face',      ja: '目線・表情',                  en: 'Gaze & expressions',            descEn: 'Look at camera, expressions, blink handling', descJa: 'カメラ目線・表情・まばたきの補正' },
+  { id: 'camera',    ja: 'カメラ設定',                  en: 'Camera settings',               descEn: 'Focal length, roll, face perspective correction', descJa: '焦点距離・傾き・顔パース補正' },
+  { id: 'effects',   ja: '演出',                        en: 'Effects',                       descEn: 'Wind, light, shadows, depth of field, rim light, particles', descJa: '風・ライト・影・ぼかし・リムライト・パーティクル' },
+  { id: 'display',   ja: '画面の見た目',                en: 'Appearance',                       descEn: 'Aspect ratio, background color and image', descJa: '画面の比率・背景の色・背景の画像' },
+  { id: 'objects',   ja: '3Dオブジェクト',              en: '3D objects',                    descEn: 'Collision cubes, breath vapor, steam', descJa: '当たりキューブ・吐息・湯気' },
+  { id: 'bookmarks', ja: 'しおり・履歴・クイックカメラ', en: 'Bookmarks, history & quick cameras',  descEn: 'Save and recall poses and views', descJa: '作ったポーズや視点の記録と呼び出し' },
+  { id: 'save',      ja: '保存と書き出し',              en: 'Saving & exporting',            descEn: 'Projects, images (PNG), poses (VRMA), transfer settings', descJa: 'プロジェクト・画像（PNG）・ポーズ（VRMA）・設定の引っ越し' },
+  { id: 'obs',       ja: 'OBSに映す',                   en: 'Showing it in OBS',             descEn: 'Browser source, background, studio mode', descJa: 'ブラウザソースの設定・背景・スタジオモード' },
+  { id: 'tracking',  ja: 'トラッキング（Webカメラ・VMC）', en: 'Tracking (webcam & VMC)',    descEn: 'Webcam, microphone, VSeeFace, expression keys', descJa: 'Webカメラ・マイク・VSeeFaceなどによる操作、表情キー' },
+  { id: 'vmc',       ja: 'VMC対応ソフトへ送る',         en: 'Sending to VMC apps',           descEn: 'Send your pose to VSeeFace and similar software', descJa: '作ったポーズをVSeeFaceなどへ送信する' },
+  { id: 'keys',      ja: 'キー設定',                    en: 'Keyboard shortcuts',            descEn: 'Default keys and how to change them', descJa: 'キーの一覧（初期設定）と変更方法' },
+  { id: 'license',   ja: 'ライセンス',                  en: 'License',                       descEn: 'Entering a license key', descJa: 'ライセンスキーの入れ方' },
+  { id: 'faq',       ja: 'よくある質問',                en: 'FAQ',                           descEn: 'What to check when something does not work', descJa: 'うまく動作しないときの確認事項' },
+  { id: 'changes',   ja: '更新履歴',                    en: 'Changelog',                     descEn: 'Changes in each version', descJa: 'バージョンごとの変更点' },
   // group を付けたページからは、目次で別の段落になる（番号なし）
-  { id: 'glossary',  ja: '用語集',                      en: 'Glossary',                      descJa: '配信・VRM・トラッキング・撮影の言葉', group: { ja: 'これからVTuberを始める方へ', en: 'For new VTubers' } },
+  { id: 'glossary',  ja: '用語集',                      en: 'Glossary',                      descEn: 'Streaming, VRM, tracking and camera terms', descJa: '配信・VRM・トラッキング・撮影の言葉', group: { ja: 'これからVTuberを始める方へ', en: 'For new VTubers' } },
 ];
 
 const UI = {
   ja: { sub: '使い方', menu: '目次', first: 'このページの要点', prev: '前へ', next: '次へ', shot: 'ここにスクショ', foot: '© 2026 KurotamaNao' },
-  en: { sub: 'Guide', menu: 'Menu', first: 'The short version', prev: 'Previous', next: 'Next', shot: 'Screenshot goes here', foot: '© 2026 KurotamaNao' },
+  en: { sub: 'Guide', menu: 'Menu', first: 'Key points', prev: 'Previous', next: 'Next', shot: 'Screenshot goes here', foot: '© 2026 KurotamaNao' },
 };
 
 (function () {
@@ -84,7 +84,7 @@ const UI = {
   if (cards) {
     cards.innerHTML = PAGES.slice(1).map((p, i) => `${p.group ? `
       <li class="group">${p.group[lang]}</li>` : ''}
-      <li><a href="${file(p.id)}"><b>${numbered(i + 1) ? `${i + 1}. ` : ''}${p[lang]}</b><span>${lang === 'ja' ? p.descJa : ''}</span></a></li>`).join('');
+      <li><a href="${file(p.id)}"><b>${numbered(i + 1) ? `${i + 1}. ` : ''}${p[lang]}</b><span>${lang === 'ja' ? p.descJa : p.descEn}</span></a></li>`).join('');
   }
 
   // 前へ・次へ

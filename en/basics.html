@@ -3,14 +3,123 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>How to pose (basics) | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="basics">
 <main>
-<h1>Posing basics</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/basics.html">日本語のページを見る</a></p></div>
+<h1>How to pose (basics)</h1>
+<p class="lead">How to select, move and rotate body parts, and how to control the camera and light. The keys shown are the defaults (you can change them in <a href="keys.html">Keyboard shortcuts</a>).</p>
+
+<div class="first">
+<ul>
+  <li>Move the mouse over the part you want to move and it lights up. <b>Drag</b> it to move it.</li>
+  <li><b>Hands and feet</b> are pulled when you drag them, and the elbows and knees follow. <b>Head, chest, arms and other parts</b> rotate at their joint when you drag them.</li>
+  <li>Select a part and press <kbd>G</kbd> to <b>grab and move</b> it, or <kbd>R</kbd> to <b>rotate</b> it. Move the mouse to move it, click to confirm, and right-click to cancel (<a href="#grs">details</a>).</li>
+  <li>Press <kbd>Esc</kbd> to deselect the part.</li>
+  <li><b>Drag the background</b> to orbit the camera. Use the mouse wheel to move closer or farther.</li>
+  <li>Press <kbd>Ctrl</kbd>+<kbd>Z</kbd> to undo.</li>
+  <li>If you are not sure what to do, check the yellow <b>Guide</b> at the top left of the screen. It shows what you can do in the current state.</li>
+</ul>
+</div>
+
+<div class="note"><p>As in the app, “left” and “right” in this guide mean <b>left and right from the character's point of view</b>.</p></div>
+
+<h2 id="screen">The screen</h2>
+<table>
+  <tr><th>Area</th><th>Contents</th></tr>
+  <tr><td>Top menu</td><td>File / Tracking / Streaming / View / Shortcuts / Help / 🌐 Language. The arrows to the right are “Undo” and “Redo”.</td></tr>
+  <tr><td>Top left</td><td>The yellow <b>Guide</b> (shows what you can do in the current state) and <b>buttons</b> for frequently used settings (“Joint limits” and “Face perspective correction” by default).</td></tr>
+  <tr><td>Right panels</td><td>Pose / Gaze &amp; expressions / Camera / Effects / 3D objects / Appearance. Click a heading to open or close it.</td></tr>
+  <tr><td>Top right</td><td>XYZ axes. Click an axis to view from that direction (moves the camera).</td></tr>
+  <tr><td>Floating windows</td><td>Quick cameras / History &amp; bookmarks / Live controls / 3D object list and more. Drag a heading to move the window.</td></tr>
+</table>
+<p>Move the mouse over a setting name to see its description in a tooltip.</p>
+<div class="note"><p>Drag a panel heading onto the screen to turn it into a <b>floating window</b> that you can place anywhere. Right-click a frequently used setting to add it as a <b>top-left button</b>. See <a href="layout.html">Arranging the screen</a> for details.</p></div>
+<figure class="shot" data-src="../images/en/basics-screen.png" data-what="The whole screen with labels for each area"></figure>
+
+<h2 id="select">Selecting parts (grab modes)</h2>
+<p>Move the mouse over the model and the parts you can move light up. Click to select a part, and drag to move it. Press <kbd>Esc</kbd> to deselect.</p>
+<p>There are four grab modes. Switch between them with “Grab mode” in the “Pose” panel or with <kbd>Tab</kbd>.</p>
+<table>
+  <tr><th>Grab mode</th><th>Main use</th></tr>
+  <tr><td>Mesh</td><td>Grabs the surface of the body. This is the usual mode.</td></tr>
+  <tr><td>Bone</td><td>Grabs the bones (lines and circles). Use it to select parts hidden by clothes or hair.</td></tr>
+  <tr><td>3D objects</td><td>Grabs only collision cubes, breath vapor and steam (not the body).</td></tr>
+  <tr><td>Camera only</td><td>Does not grab the body; only the camera moves.</td></tr>
+</table>
+<p>If bangs or other hair are in front and you cannot grab the face, press <kbd>H</kbd> (Don't grab hair) to grab the face or body behind them.</p>
+
+<h2 id="move">Moving and rotating</h2>
+<p>What happens when you drag depends on the part.</p>
+<table>
+  <tr><th>Part</th><th>Drag</th><th>Drag while holding a key</th></tr>
+  <tr><td>Hands / feet</td><td>Pull to move (the elbows / knees follow)</td><td><kbd>F</kbd>: rotate only the wrist / ankle<br><kbd>T</kbd>: keep the position and swing the elbow / knee</td></tr>
+  <tr><td>Hips</td><td>Move the whole body</td><td><kbd>F</kbd>: rotate the hips</td></tr>
+  <tr><td>Fingers</td><td>The whole finger bends along</td><td><kbd>F</kbd>: rotate only that joint</td></tr>
+  <tr><td>Head, neck, chest, arms, etc.</td><td>Rotate</td><td><kbd>T</kbd>: twist</td></tr>
+  <tr><td>Blue ring at the feet (root)</td><td>Move the whole body on the floor</td><td>Rotate the whole body with the rotation ring (lie down, change direction)</td></tr>
+  <tr><td>Hair strands</td><td>The strand bends along. Moved strands stop swaying and stay pinned</td><td>—</td></tr>
+</table>
+<ul>
+  <li><kbd>Shift</kbd>+drag: move slowly and precisely</li>
+  <li>Arrow keys <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd>: move or rotate a little at a time (<kbd>Ctrl</kbd>+<kbd>↑</kbd><kbd>↓</kbd> for back / forward, add <kbd>Shift</kbd> for finer steps)</li>
+</ul>
+<p>A rotation ring appears on the selected part. Drag a colored line of the ring to rotate only in that direction (you can hide the ring in “Pose” → “Advanced”).</p>
+<figure class="shot" data-src="../images/en/basics-ring.png" data-what="A selected arm with the rotation ring"></figure>
+
+<h3 id="grs">Moving with keys (Blender-style G / R / S)</h3>
+<p>Select a part, press a key, and move the mouse to move it (no dragging needed).</p>
+<table>
+  <tr><th>Key</th><th>Action</th></tr>
+  <tr><td><kbd>G</kbd></td><td>Move</td></tr>
+  <tr><td><kbd>R</kbd></td><td>Rotate</td></tr>
+  <tr><td><kbd>S</kbd></td><td>Scale (3D objects only)</td></tr>
+</table>
+<p>After pressing the key, you can use the following. The current direction and value are shown at the bottom of the screen.</p>
+<ul>
+  <li><kbd>X</kbd> <kbd>Y</kbd> <kbd>Z</kbd>: lock to that direction (press again to lock to the part's own direction)</li>
+  <li>Numbers: enter a value (cm for moving, degrees for rotating)</li>
+  <li>Click or <kbd>Enter</kbd>: confirm / right-click or <kbd>Esc</kbd>: cancel</li>
+  <li><kbd>Shift</kbd>: move more finely</li>
+</ul>
+<p>The direction colors match the XYZ axes at the top right: X = red (left / right), Y = green (back / forward), Z = blue (up / down).</p>
+
+<h3 id="limits">Joint limits</h3>
+<p>When ON, joints only bend within a natural human range. Switch it with <kbd>L</kbd> or the top-left button. The change applies to parts you move afterwards (existing poses stay as they are).</p>
+
+<h3 id="reset">Resetting the pose</h3>
+<p>The “Pose” panel has “Reset selected part”, “T-pose” and “A-pose” buttons.</p>
+
+<h2 id="camera">Moving the camera</h2>
+<table>
+  <tr><th>Action</th><th>Result</th></tr>
+  <tr><td>Left-drag the background</td><td>Orbit the camera</td></tr>
+  <tr><td>Right-drag the background</td><td>Pan the camera</td></tr>
+  <tr><td>Mouse wheel</td><td>Move closer / farther</td></tr>
+  <tr><td>Drag while holding the mouse wheel</td><td>Move closer / farther (pan while holding <kbd>Alt</kbd>)</td></tr>
+  <tr><td><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> (nothing selected)</td><td>Look up, down, left or right without moving the camera</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+right-drag</td><td>Turn the camera without moving it</td></tr>
+  <tr><td>Click the XYZ axes at the top right</td><td>View from that direction (front, side, top, etc.). Click again to view from the opposite side</td></tr>
+  <tr><td>Drag the XYZ axes at the top right</td><td>Orbit the camera</td></tr>
+</table>
+<div class="note"><p>If dragging over the body moves a part, press <kbd>Tab</kbd> to switch to “Camera only”. Then dragging anywhere moves the camera.</p></div>
+<p>Turn on “Lock camera” in the “Camera” panel to stop the mouse from moving the view. For focal length and other settings, see <a href="camera.html">Camera settings</a>.</p>
+
+<h2 id="light">Moving the light</h2>
+<p><kbd>Ctrl</kbd>+left-drag changes the direction of the light (works over the body or the background; the pose does not move).</p>
+<ul>
+  <li>Drag sideways: the light moves around left / right</li>
+  <li>Drag up / down: the height of the light changes</li>
+</ul>
+<p>Set brightness, color and shadows in “Effects” → “Light” (<a href="effects.html">Effects</a>).</p>
+
+<h2 id="undo">Undo / redo</h2>
+<ul>
+  <li><kbd>Ctrl</kbd>+<kbd>Z</kbd>: undo</li>
+  <li><kbd>Ctrl</kbd>+<kbd>Y</kbd> (or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd>): redo</li>
+</ul>
+<p>The arrow buttons in the top menu do the same. To go back further, choose a point in <a href="bookmarks.html#history">History</a>.</p>
 </main>
 <script src="../assets/site.js"></script>
 </body>

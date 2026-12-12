@@ -3,14 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Glossary (for new VTubers) | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="glossary">
 <main>
-<h1>Glossary</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/glossary.html">日本語のページを見る</a></p></div>
+<h1>Glossary (for new VTubers)</h1>
+<p class="lead">Words often used in this guide and in VTuber streaming. Check here when you come across a word you don't know.</p>
+
+<div class="first">
+<ul>
+  <li><b>VRM</b>: the file format for a VTuber's 3D model (avatar). VRMPoseLink loads these .vrm files.</li>
+  <li><b>OBS</b>: free software for streaming and recording. VRMPoseLink's character is shown in your stream through an OBS “browser source”.</li>
+  <li><b>Tracking</b>: reading your own movements with a camera or other device to move the character.</li>
+</ul>
+</div>
+
+<h2 id="model">Models and files</h2>
+<table>
+  <tr><th>Term</th><th>Meaning</th></tr>
+  <tr><td>VTuber</td><td>A person who posts videos or streams as a character (avatar).</td></tr>
+  <tr><td>Avatar / model</td><td>The character you use as yourself on stream. This guide calls it a “model”.</td></tr>
+  <tr><td>VRM (.vrm)</td><td>A file format for humanoid 3D avatars. It works across many VTuber apps.</td></tr>
+  <tr><td>VRMA (.vrma)</td><td>A file format for poses and motions for VRM models. It is distributed in pose packs and similar (<a href="vrma.html">Loading VRMA poses</a>).</td></tr>
+  <tr><td>VRoid Studio</td><td>Free software for making 3D characters. You can export your character as VRM.</td></tr>
+  <tr><td>Bone</td><td>The skeleton inside a model. Rotating bones moves the arms, neck and other parts.</td></tr>
+  <tr><td>Mesh</td><td>The part of a model that forms its surface (shape).</td></tr>
+  <tr><td>Swaying parts (physics)</td><td>Parts such as hair and skirts that sway naturally with movement. The calculation of this swaying is sometimes called “physics”.</td></tr>
+  <tr><td>Expressions (blend shapes)</td><td>Face shapes included in the model, such as “Happy”, “Angry”, “Blink” and “A, I, U, E, O”. You change their strength and blend them (<a href="face.html">Gaze &amp; expressions</a>).</td></tr>
+  <tr><td>T-pose / A-pose</td><td>A T-pose has both arms stretched straight out to the sides; an A-pose has them lowered diagonally. They are used as a model's base posture.</td></tr>
+</table>
+
+<h2 id="stream">Streaming</h2>
+<table>
+  <tr><th>Term</th><th>Meaning</th></tr>
+  <tr><td>Streaming software</td><td>Software that combines camera, screen, audio and more and streams it to YouTube and other sites. OBS Studio is a typical example.</td></tr>
+  <tr><td>OBS (OBS Studio)</td><td>Free software for streaming and recording (<a href="obs.html">Showing it in OBS</a>).</td></tr>
+  <tr><td>Source</td><td>An element you arrange on screen in OBS. Images, game screens, cameras and so on are each added as a source.</td></tr>
+  <tr><td>Browser source</td><td>An OBS source that shows a web page in your stream. VRMPoseLink's character is shown with this.</td></tr>
+  <tr><td>Transparent background</td><td>Making the area behind the character transparent so that only the character is layered over other scenes (such as a game screen).</td></tr>
+  <tr><td>Chroma key</td><td>A way to make a specific color, such as green, transparent. Used with software that cannot handle transparent backgrounds.</td></tr>
+  <tr><td>Vertical streaming</td><td>Streaming in a tall (9:16) frame that is easy to watch on smartphones.</td></tr>
+  <tr><td>Aspect ratio</td><td>The ratio of the width to the height of the screen. 16:9 (such as 1920 × 1080) is common for landscape streams, and 9:16 (such as 1080 × 1920) for vertical streams.</td></tr>
+  <tr><td>FPS</td><td>How many times per second the screen is redrawn (frame rate). Higher values look smoother but put more load on the PC.</td></tr>
+  <tr><td>Shortcut keys (hotkeys)</td><td>Keys that perform a specific action when pressed. In VRMPoseLink they are used for expression keys and more (<a href="keys.html">Keyboard shortcuts</a>).</td></tr>
+  <tr><td>Stream Deck</td><td>A device with many buttons for streamers. You assign key actions to the buttons.</td></tr>
+</table>
+
+<h2 id="tracking">Tracking and connections</h2>
+<table>
+  <tr><th>Term</th><th>Meaning</th></tr>
+  <tr><td>Tracking</td><td>Reading your own movements with a camera or sensors to move the character (<a href="tracking.html">Tracking</a>).</td></tr>
+  <tr><td>Face tracking</td><td>Tracking that reads the direction of your face, blinks, mouth movements and so on. It works with a webcam.</td></tr>
+  <tr><td>Full-body tracking</td><td>Tracking that reads the movement of the whole body, not just the face (body, arms, legs). It uses dedicated sensors or similar equipment.</td></tr>
+  <tr><td>Lip sync</td><td>Moving the character's mouth to match your voice.</td></tr>
+  <tr><td>VSeeFace</td><td>Free software that reads your face movements with a webcam and moves a VRM model.</td></tr>
+  <tr><td>VMC protocol</td><td>A common set of rules for exchanging model motion between applications. Compatible applications can send and receive motion to and from each other (<a href="vmc.html">Sending to VMC apps</a>).</td></tr>
+  <tr><td>Port number</td><td>A “counter number” that applications use to exchange data. The sending side and the receiving side must use the same number.</td></tr>
+</table>
+
+<h2 id="camera">Camera and look</h2>
+<table>
+  <tr><th>Term</th><th>Meaning</th></tr>
+  <tr><td>Focal length</td><td>A number (mm) that describes the type of camera lens. Smaller values show a wider area; larger values make distant things appear larger (<a href="camera.html">Camera settings</a>).</td></tr>
+  <tr><td>Wide angle / telephoto</td><td>A lens with a small focal length is wide-angle; one with a large focal length is telephoto. Wide angles make near things look large for more impact; telephoto lenses reduce depth and look flatter.</td></tr>
+  <tr><td>Perspective</td><td>The sense of depth where near things look larger and far things look smaller.</td></tr>
+  <tr><td>Focus / depth of field</td><td>The focus is the position that appears sharp. The effect of blurring what is in front of or behind the focus is called “depth of field”. In VRMPoseLink this is “Depth of field” (<a href="effects.html">Effects</a>).</td></tr>
+  <tr><td>Focus pull</td><td>Moving the focus during a shot to shift attention from one thing to another.</td></tr>
+  <tr><td>Rim light</td><td>Light that makes the character's outline glow from behind, making them stand out from the background.</td></tr>
+  <tr><td>Particles</td><td>Effects of small floating particles such as dust or specks of light.</td></tr>
+</table>
 </main>
 <script src="../assets/site.js"></script>
 </body>

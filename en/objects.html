@@ -3,14 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>3D objects | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="objects">
 <main>
 <h1>3D objects</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/objects.html">日本語のページを見る</a></p></div>
+<p class="lead">Collision cubes, breath vapor and steam that you place in the scene. Use them in the “3D objects” panel.</p>
+
+<div class="first">
+<ol>
+  <li>Click “<b>+ Add object</b>” in the “3D objects” panel and choose Breath vapor, Steam or Collision cube.</li>
+  <li><b>Drag</b> the object that appears to where you want it.</li>
+  <li>For breath vapor, set “<b>Attach to</b>” to “Head” so that it moves with the head.</li>
+</ol>
+</div>
+
+<table>
+  <tr><th>Type</th><th>Use</th></tr>
+  <tr><td>Collision cube</td><td>An invisible box that only swaying parts such as hair and skirts collide with. The body passes through it, so even if you sink the body below the floor, the hair spreads out on top of the floor.</td></tr>
+  <tr><td>Breath vapor</td><td>White breath comes out of a sphere (or box) placed at the mouth or elsewhere. The breath goes in the direction of the arrow.</td></tr>
+  <tr><td>Steam</td><td>Steam rises gently from the box (or sphere) you place. For a bath scene, place a flat box at the bottom of the screen.</td></tr>
+</table>
+<p>Dust and light particles drift over the whole screen, so they are in “Effects” (<a href="effects.html">Effects</a>).</p>
+<figure class="shot" data-src="../images/en/objects-overview.png" data-what="Breath vapor at the mouth and steam at the bottom of the screen"></figure>
+
+<h2 id="add">Adding</h2>
+<ol>
+  <li>Click “+ Add object” in the “3D objects” panel.</li>
+  <li>Choose “Collision cube”, “Breath vapor” or “Steam”.</li>
+  <li>The object is placed in the scene. Drag it to where you want it.</li>
+</ol>
+<p>“3D model (FBX / glb)” will be supported in the future.</p>
+
+<h2 id="select">Selecting and moving</h2>
+<p>Placed objects are listed in the “3D object list”. Choose with “List location” whether the list is shown as a floating window or inside this panel.</p>
+<ul>
+  <li>Click an item in the list to select it. <kbd>Ctrl</kbd>+click selects several; <kbd>Shift</kbd>+click selects a range.</li>
+  <li>Drag a selected object on the screen to move it, and tilt it with the rotation ring.</li>
+  <li>Arrow keys move it 1 cm at a time (<kbd>Ctrl</kbd>+<kbd>↑</kbd><kbd>↓</kbd> for back / forward).</li>
+  <li>You can also use <kbd>G</kbd> (move), <kbd>R</kbd> (rotate) and <kbd>S</kbd> (scale) (<a href="basics.html#grs">Moving with keys</a>).</li>
+  <li><kbd>Shift</kbd>+<kbd>D</kbd> duplicates it.</li>
+  <li>Set the grab mode to “3D objects” (<kbd>Tab</kbd>) to grab only objects and not the body.</li>
+</ul>
+<p>The <b>eye icon</b> in the list shows or hides an object (hidden vapor and steam do not appear, and hidden cubes do not collide). Lock an object with the <b>lock icon</b> so it cannot be touched on the screen.</p>
+<figure class="shot" data-src="../images/en/objects-list.png" data-what="The 3D object list window"></figure>
+
+<h2 id="settings">Settings</h2>
+<p>The settings of the selected object appear in the panel (if you select several, they are all listed).</p>
+<table>
+  <tr><th>Setting</th><th>Description</th></tr>
+  <tr><td>Attach to</td><td>Choose a body part and the object moves with it (for breath vapor, “Head” and so on). You can also click “Pick in view” and click a body part. With “None”, it stays where you placed it.</td></tr>
+  <tr><td>Shape</td><td>For breath vapor and steam, choose Sphere / Box.</td></tr>
+  <tr><td>Width, height (thickness), depth</td><td>The size (cm).</td></tr>
+  <tr><td>When it comes out</td><td>Breath vapor only: With breathing / With voice (when the mouth opens) / Both breathing and voice. “With breathing” exhales at the speed set in Effects → “Breathing”.</td></tr>
+  <tr><td>Amount, particle size, intensity</td><td>The look of the breath vapor and steam.</td></tr>
+  <tr><td>Collision margin</td><td>Collision cubes only. Adjust it when the hair floats a little or sinks in.</td></tr>
+  <tr><td>Collide with hair / Collide with other swaying parts</td><td>Collision cubes only. Choose what collides with the cube.</td></tr>
+</table>
+<p><b>Copy settings</b> / <b>Paste</b>: copies only the look (size, amount, density, etc.), not the position. Works between objects of the same type.</p>
+<p>The <b>Straighten</b> and <b>Delete</b> buttons are also here.</p>
+
+<h2 id="all">Global settings</h2>
+<table>
+  <tr><th>Setting</th><th>Description</th></tr>
+  <tr><td>Use collision cubes</td><td>When OFF, none of the placed collision cubes take effect (their positions are kept).</td></tr>
+  <tr><td>Show 3D objects in the editor</td><td>Shows the outlines of the boxes and spheres. They are not shown on stream (the vapor and steam themselves are).</td></tr>
+  <tr><td>Let me grab them in the view even when not selected</td><td>By default, objects that are not selected cannot be grabbed, so dragging on the floor orbits the camera.</td></tr>
+</table>
 </main>
 <script src="../assets/site.js"></script>
 </body>

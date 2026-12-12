@@ -3,14 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VRMPoseLink Guide</title>
+<title>Gaze &amp; expressions | VRMPoseLink Guide</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body data-lang="en" data-page="face">
 <main>
 <h1>Gaze &amp; expressions</h1>
-<div class="todo"><p><b>Coming soon.</b> The English guide will be added after the Japanese version is finished.</p>
-<p><a href="../ja/face.html">日本語のページを見る</a></p></div>
+<p class="lead">What you can do in the “Gaze &amp; expressions” panel.</p>
+
+<div class="first">
+<ul>
+  <li><b>Expressions</b>: set the strength with the sliders. You can blend several expressions.</li>
+  <li><b>Look at camera</b>: turn on “Look at camera” and the eyes follow the camera even when it moves.</li>
+  <li>If an expression breaks the shape of the eyes when blinking, use “<b>Adjust</b>” or “<b>Stop</b>” for that expression.</li>
+</ul>
+</div>
+
+<h2 id="gaze">Gaze</h2>
+<ul>
+  <li><b>Look at camera</b>: the eyes follow the camera even when it moves.</li>
+  <li><b>Gaze left / right, up / down</b>: set the direction of the eyes with the sliders.</li>
+  <li><b>Eye range</b>: widen it when the eyes barely move even though you change the gaze. It also applies to gaze from the webcam and VSeeFace, and is remembered for each model.</li>
+</ul>
+
+<h2 id="expr">Expressions</h2>
+<p>The expressions included in the model are listed. Set the strength with the sliders and blend them. “Reset expressions” sets them all back to 0.</p>
+<p>You can choose how blinking is handled for each expression.</p>
+<ul>
+  <li><b>Adjust</b>: the stronger the expression, the weaker the blinks (so the shape of the eyes does not break).</li>
+  <li><b>Stop</b>: no blinking while the expression is showing.</li>
+</ul>
+<p>Use “All: dampen”, “All: stop” or “Clear all” under “Blink, all at once” to set this for every expression except the mouth shapes (A, I, U, E, O) and blinks / winks. This also applies to expressions received from the webcam or VSeeFace.</p>
+<p>To change expressions with keys, use <a href="tracking.html#expr-keys">Expression keys</a>.</p>
+<figure class="shot" data-src="../images/en/pose-face.png" data-what="The Gaze &amp; expressions panel (expression sliders with Adjust / Stop)"></figure>
 </main>
 <script src="../assets/site.js"></script>
 </body>

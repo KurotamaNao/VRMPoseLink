@@ -12,6 +12,14 @@
 <p class="lead">Changes in each version of VRMPoseLink. The newest version is at the top.</p>
 
 <!-- このページは tools/make_changes.py で 更新履歴.md から作っています。直接書きかえないでください。 -->
+<h2>ver0.1.2 (2026/12/16)</h2>
+<ul>
+  <li>Fixed the elbow gradually turning outward when you drag a hand around. The elbow now settles downward</li>
+  <li>The &quot;Source per body part&quot; setting is now remembered separately for webcam, VMC and both (switching brings back the last setting you used)</li>
+  <li>Added an &quot;Up to chest&quot; button (face, spine and chest) to &quot;Source per body part&quot;</li>
+  <li>Fixed blinking stopping when several expressions with blink &quot;Adjust&quot; were showing (it now weakens blinking only by the strongest one)</li>
+  <li>Renamed the expression &quot;Normal&quot; to &quot;Neutral&quot; and excluded it from &quot;All: dampen&quot; / &quot;All: stop&quot;</li>
+</ul>
 <h2>ver0.1.1 (2026/12/14)</h2>
 <ul>
   <li>Fixed semi-transparent parts (alpha mode &quot;Blend&quot;) looking darker than in Blender and other apps</li>

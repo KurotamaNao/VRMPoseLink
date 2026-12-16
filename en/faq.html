@@ -63,14 +63,15 @@
 <table>
   <tr><th>Button</th><th>Parts overwritten by received motion</th></tr>
   <tr><td>Face only</td><td>Expressions, blinks and mouth / gaze / head and neck</td></tr>
-  <tr><td>Upper body</td><td>Face only + spine and chest / arms and hands / fingers</td></tr>
+  <tr><td>Up to chest</td><td>Face only + spine and chest (the arms and everything below keep the pose you made)</td></tr>
+  <tr><td>Upper body</td><td>Up to chest + arms and hands / fingers</td></tr>
   <tr><td>Full body</td><td>Upper body + hips (rotation and position) / legs and feet</td></tr>
 </table>
 <p>However, a hand set to “Fixed” or “Follow head” in the “<a href="tracking.html#live-window">Live controls</a>” window (<kbd>Q</kbd>: left hand, <kbd>E</kbd>: right hand) takes priority over the received arms. That hand is placed where it is in the bookmarked pose.</p>
 <p>To switch poses with bookmarks, do one of the following.</p>
 <ul>
   <li>To switch the body pose: set “Source per body part” to “Face only”.</li>
-  <li>To use your own pose for the arms only: in the “Source per body part” table, set “Arms &amp; hands” and “Fingers” to “Off”. Spine and chest can keep using the motion received from the VMC software.</li>
+  <li>To use your own pose for the arms: set “Source per body part” to “Up to chest”. The face, spine and chest keep using the motion received from the VMC software.</li>
 </ul>
 <h3>The face doesn't move correctly with the webcam</h3>
 <p>Look straight at the camera and click “Set current face direction as front”. Adjust blinks and mouth movement with their sensitivity settings (<a href="tracking.html#webcam">Webcam</a>).</p>
